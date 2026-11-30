@@ -20,7 +20,7 @@
 
 | Date | Member | Tool / source | Research action | AI suggestion checked? | Change made / correction |
 |---|---|---|---|---|---|
-| [date] | [name] | [e.g., ChatGPT + primary source S2] | [what you asked/read] | [how verified] | [what changed] |
-| [date] | [name] | [tool] | [action] | [verification] | [result] |
+| Nov 28/2026 | Cesar | ChatGPT + JetBrains Developer Ecosystem Survey 2026 (S2) | Used AI to investigate coding-agent adoption in 2026, including the reported 90% weekly and 68% daily usage figures. Reviewed the original survey and its methodology. | Record whether the AI correctly identified the surveyed population, percentages and study limitations.] | Ensure the findings refer to surveyed professional developers, not all developers worldwide. |
+| Nov 28/2026 | Cesar | ChatGPT + NBER Working Paper 2026 (S3) |Used AI to summarize research on developer productivity and investigate the reported 240% increase in commits compared with a 30% increase in releases. Reviewed the original study's findings and limitations. | Record whether the AI correctly explained the statistics, study population and difference between commits and releases. | Distinguish increased coding activity from completed software delivery. Do not interpret the findings as a 240% productivity improvement for every developer. |
 
 **Reflection tip:** Write down one real instance where an AI answer was inaccurate or incomplete, then show the source or test that exposed it. Do not invent an error just to fill section B3.
