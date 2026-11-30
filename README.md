@@ -8,9 +8,9 @@
 
 | Member | Student number | Presentation role | GitHub profile |
 |---|---|---|---|
-| [Member 1] | 2026 event and definitions | Cesar | cesar-penalver |
-| [Member 2] | Survey, research and data | Jasmeen | jasmeen10092007-svg
-| [Member 3] | Demo, limits and discussion | Prashanthi| vp6wgjc29d-hub |
+| Cesar | 2026 event and definitions | Introduce AI coding agents, explain how they work, and research GitHub Copilot developments in 2026.  | cesar-penalver |
+| Jasmeen | Survey, research and data | Investigate the adoption of AI coding agents and evaluate their impact on software development productivity. | jasmeen10092007-svg
+| Prashanti | Demo, limits and discussion | Demonstrate the practical use of an AI coding agent and explain why human programming skills remain important.| vp6wgjc29d-hub |
 
 > Adjust speaking roles and the table for your actual group size (2–4). Each person must appear and speak in the finished video.
 
