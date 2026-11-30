@@ -58,7 +58,6 @@ ai-evaluation/          Two distinct draft grading prompts, actual-response slot
 README.md               Overview, sources, video, discussion prompt
 SOURCES.md              Credible research references
 reflection.md           Exact required A1–A5 and B1–B4 headings
-GITHUB-WORKFLOW.md      Issue/branch/PR/Discussion plan
 SUBMISSION-CHECKLIST.md Final requirements and completion checks
 ```
 
