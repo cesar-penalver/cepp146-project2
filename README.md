@@ -28,7 +28,7 @@ AI coding agents go beyond suggesting individual lines of code. Given a programm
 
 ## Video
 
-- **Public YouTube URL:** [CHECK OUR YOUTUBE VIDEO]("https://www.youtube.com/watch?v=LzTzinEgp84")
+- **Public YouTube URL:** [![CHECK OUR YOUTUBE VIDEO](https://img.youtube.com/vi/LzTzinEgp84/hqdefault.jpg)](https://www.youtube.com/watch?v=LzTzinEgp84)
 - **Target duration:** 3:00.
 - **Format:** Three student narrators, original slides and a short terminal demonstration. **No AI-generated voice.**
 - **Script:** [`presentation-materials/video-script.md`](presentation-materials/video-script.md)
