@@ -28,8 +28,8 @@ AI coding agents go beyond suggesting individual lines of code. Given a programm
 
 ## Video
 
-- **Public YouTube URL:** [PASTE PUBLIC YOUTUBE LINK AFTER PUBLISHING]
-- **Target duration:** 2:45–2:55; absolute assignment requirement 2:30–3:00.
+- **Public YouTube URL:** [CHECK OUR YOUTUBE VIDEO]("https://www.youtube.com/watch?v=LzTzinEgp84")
+- **Target duration:** 3:00.
 - **Format:** Three student narrators, original slides and a short terminal demonstration. **No AI-generated voice.**
 - **Script:** [`presentation-materials/video-script.md`](presentation-materials/video-script.md)
 - **Storyboard:** [`presentation-materials/storyboard.md`](presentation-materials/storyboard.md)
