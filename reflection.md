@@ -38,7 +38,33 @@ Our conclusion is that AI grading is useful for identifying weaknesses, improvin
 
 ## A5. What Would You Do Differently?
 
-[Describe changes you actually made because of the feedback, link the corresponding PR or commit, and explain one recommendation you chose not to follow and why.]
+The AI evaluations helped us identify weaknesses in our project documentation, evidence verification and group reflection.
+
+Following ChatGPT's initial evaluation, we made several improvements:
+
+Repository documentation: We updated the README with the public YouTube link, a clearer team table and a stronger explanation of the societal relevance of AI coding agents.
+
+Collaboration evidence: We created COLLABORATION.md to provide direct links to individual commits, GitHub Issues, pull requests and team discussions.
+
+Research accuracy: We reviewed our interpretation of the JetBrains survey and NBER working paper, ensuring that adoption statistics were not confused with productivity and that Git commits were distinguished from software releases.
+
+Critical reflection: We expanded our comparison of the AI evaluations and acknowledged the limitations of automated grading.
+
+After these improvements, ChatGPT's provisional evidence-supported score increased from 50.5/100 to 62/100. However, several criteria remained unverifiable because the AI could not independently access all the submitted materials.
+
+For future projects, we would improve our process by:
+
+Maintaining a record of individual contributions throughout the project rather than collecting evidence near the submission date.
+
+Providing both AI models with the same finalized project materials and evaluation rubric.
+
+Independently checking AI-generated claims against original research publications.
+
+Including video transcripts and timestamps to make presentation content easier to evaluate.
+
+Completing group reflections throughout the research process rather than leaving them until the end.
+
+Our main lesson is that producing quality work and providing verifiable evidence of that work are equally important in collaborative software development. AI feedback can support continuous improvement, but the responsibility for accuracy, completeness and final decisions remains with the team.
 
 # Part B: AI Research Assistance Reflection
 
