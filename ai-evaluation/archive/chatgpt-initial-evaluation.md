@@ -20,7 +20,8 @@ This archive records the initial evaluation, not the later reassessment of 62/10
 
 You are a Computer Programming and Analysis student presenting a short current-event project about AI coding agents in 2026. Please evaluate the finished group deliverables as a careful college instructor, using the rubric provided. Our research focuses on real 2026 GitHub, JetBrains and NBER developments. We are NOT predicting that all programmers will disappear.
 
-Repository: [https://github.com/cesar-penalver/cepp146-project2/tree/main](https://github.com/cesar-penalver/cepp146-project2/tree/main) Public YouTube video: [https://www.youtube.com/watch?v=LzTzinEgp84](https://www.youtube.com/watch?v=LzTzinEgp84)
+- Repository: [https://github.com/cesar-penalver/cepp146-project2/tree/main](https://github.com/cesar-penalver/cepp146-project2/tree/main) 
+- Public YouTube video: [https://www.youtube.com/watch?v=LzTzinEgp84](https://www.youtube.com/watch?v=LzTzinEgp84)
 
 Please open the available links and differentiate **directly checked evidence**, **claims inferred from text**, and **items you could not access or verify**. Do not pretend to have seen the video or GitHub activity if access is unavailable. In particular, inspect the `SOURCES.md` citation quality, verify the survey denominator/qualification and the NBER interpretation, and assess whether every team member contributed visibly in GitHub and on video. Evaluate the work as actually submitted, not as planned.
 
