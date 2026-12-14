@@ -252,67 +252,231 @@ Supporting evidence:
 - [Research Sources](SOURCES.md)
 - [Individual Team Contributions](COLLABORATION.md)
 
+
 ## B2. What Worked Well
 
-AI was particularly useful in three areas.
+AI was particularly useful in three areas: research
+interpretation, programming and debugging, and project
+organization.
 
-### Research interpretation
+### Research Interpretation
 
-ChatGPT helped clarify the difference between technology adoption and software development productivity.
+ChatGPT helped clarify the difference between technology
+adoption and software development productivity.
 
-For example, the JetBrains survey reported that 90% of surveyed professional developers used AI coding agents at work at least weekly, while 68% used them daily.
+For example, the JetBrains survey reported that 90% of
+surveyed professional developers used AI coding agents
+at work at least weekly, while 68% used them daily.
 
-These statistics describe how frequently developers use AI coding agents. They do not establish how much more productive those developers become.
+These statistics measure usage frequency rather than
+improvements in developer productivity.
 
-Similarly, our review of NBER Working Paper 35275 helped distinguish three different measurements: Git commits, projects and software releases. The estimated cumulative effects of autonomous coding agents were approximately 240%, 80% and 30%, respectively.
+Similarly, our review of NBER Working Paper 35275 helped
+distinguish three measurements of software development:
+Git commits, projects, and software releases.
 
-This distinction helped us communicate that generating more code does not necessarily produce a proportional increase in finished software.
+The estimated cumulative effects of autonomous coding
+agents were approximately:
 
-### Programming and debugging
+- Git commits: +240%.
+- Projects: +80%.
+- Software releases: +30%.
 
-Prashanti reported that an AI coding agent helped correct a Python average-calculation function that raised a ZeroDivisionError when given an empty list.
+These study-specific estimates demonstrate that increased
+coding activity does not necessarily produce a proportional
+increase in delivered software.
 
-Before the correction, the empty-list test failed. After the modification, she reported that all three tests passed.
+AI helped us interpret and communicate these distinctions,
+while the original research publications provided the
+evidence supporting our conclusions.
 
-This example demonstrated how AI can assist developers with diagnosing errors, suggesting modifications and supporting iterative debugging.
+### Programming and Debugging
 
-### Project organization and evaluation
+Prashanti used an AI coding agent to investigate a Python
+function that produced a ZeroDivisionError when calculating
+the average of an empty list.
 
-ChatGPT provided structured feedback that helped identify incomplete documentation, insufficient collaboration evidence and weaknesses in our reflection.
+Her documented prompt was:
 
-Following this feedback, we improved our README, created a collaboration evidence document and expanded our reflection.
+> Fix calculate_average so it does not crash on empty list.
+> Do not return a misleading value.
 
-These improvements demonstrated how AI can assist with quality assurance beyond the generation of programming code.
+The AI initially suggested returning zero when the input
+list was empty. Although this prevented the original error,
+it introduced a misleading result because zero could also
+represent a valid numerical average.
+
+After reviewing the generated solution, Prashanti identified
+the problem and implemented the following correction:
+
+```python
+def calculate_average(numbers):
+    if not numbers:
+        raise ValueError("Cannot average an empty list")
+    return sum(numbers) / len(numbers)
+```
+
+The corrected function explicitly identifies invalid input
+rather than returning a misleading numerical result.
+
+The documented test results were:
+
+| Test Case | Input | Expected Result | Reported Result |
+|---|---|---|---|
+| Normal list | `[10, 20, 30]` | `20` | Passed |
+| Empty list | `[]` | `ValueError` | Passed |
+| Single number | `[50]` | `50` | Passed |
+
+This demonstration followed an iterative development
+workflow:
+
+1. Specify the expected behavior.
+2. Request an AI-generated correction.
+3. Execute the tests.
+4. Inspect the generated code changes.
+5. Correct inappropriate behavior.
+6. Approve the final solution through human review.
+
+The example demonstrated how AI can assist with debugging
+and code generation while developers remain responsible
+for determining whether the solution satisfies the
+intended software requirements.
+
+Supporting evidence:
+
+- [Python Demonstration](code-demos/demo.py)
+- [Test Cases](code-demos/test_demo.py)
+- [Documented Demonstration Results](code-demos/demo-results.md)
+
+### Project Organization and Evaluation
+
+ChatGPT and Gemini provided structured feedback that
+helped identify weaknesses in our project documentation,
+collaboration evidence, and group reflection.
+
+Following the evaluations, we improved our repository
+documentation, expanded our reflection, completed AI
+evaluation records, and added supporting evidence for
+our presentation.
+
+These improvements demonstrated that AI can support
+quality assurance and project organization beyond the
+generation of programming code.
+
+---
 
 ## B3. What Did Not Work Well
 
-Despite its usefulness, AI presented several limitations that required human judgment and independent verification.
+Despite its usefulness, AI presented several limitations
+that required human judgment and independent verification.
 
-### Incorrect or mismatched research references
+### Incorrect or Mismatched Research References
 
-During its evaluation, Gemini referred to a different NBER working paper and a broader JetBrains survey rather than directly verifying the specific publications used in our project.
+During an earlier evaluation, Gemini referred to a different
+NBER working paper and a broader JetBrains survey rather
+than directly verifying the specific publications used
+in our project.
 
-This demonstrated that an AI-generated reference can appear credible while failing to support the exact claim being investigated.
+This demonstrated that AI-generated references can appear
+credible without necessarily supporting the exact claim
+being investigated.
 
-We learned that researchers must verify publication titles, dates, research populations, statistical measurements and original source links.
+We learned that researchers must independently verify:
 
-### Technically working code does not guarantee correct behavior
+- Publication titles and authors.
+- Publication dates.
+- Research populations and methodology.
+- Statistical measurements and interpretations.
+- Original source links.
 
-In Prashanti's debugging example, the AI coding agent corrected the empty-list exception by returning zero. However, it did not adequately explain why zero was the appropriate result.
+AI-generated explanations should not replace the original
+research evidence.
 
-Although the modified function reportedly passed its tests, determining the correct behavior still required human judgment.
+### Technically Working Code Does Not Guarantee Correct Behavior
 
-For example, returning zero, returning None or raising a meaningful exception could represent different programming requirements.
+Prashanti's programming demonstration revealed an important
+limitation of AI-generated code.
 
-The appropriate solution depends on what the function is expected to accomplish, not simply whether it avoids crashing.
+The AI coding agent initially resolved the empty-list error
+by returning zero.
 
-### Limitations when accessing external information
+Although the initial solution reportedly passed its tests,
+it did not satisfy the intended requirement because an
+empty list has no numerical average.
 
-Both AI evaluations experienced limitations when accessing GitHub records or the presentation video.
+Returning zero could cause another part of a software
+application to interpret missing data as a valid result.
 
-Gemini could not independently inspect the original submission, while ChatGPT could access several repository documents but could not watch the YouTube video.
+Prashanti identified this problem through human review
+and replaced the initial solution with:
 
-These limitations demonstrated that AI assessments depend on the availability and accessibility of evidence. An AI model should acknowledge missing information rather than generate unsupported conclusions.
+```python
+raise ValueError("Cannot average an empty list")
+```
+
+She also ensured that the empty-list test expected the
+appropriate exception rather than a misleading numerical
+result.
+
+The final demonstration documented three passing tests
+covering normal input, empty input, and a single number.
+
+This experience taught us that:
+
+- Passing tests does not automatically establish correctness.
+- Tests must represent the intended software requirements.
+- Preventing an error is not necessarily the same as
+  resolving the underlying problem.
+- AI-generated changes must be inspected before acceptance.
+- Developers remain responsible for software behavior.
+
+For example, in a financial reporting application, returning
+zero when no transaction data is available could incorrectly
+suggest that no revenue was generated.
+
+This illustrates why understanding the meaning of data and
+the requirements of a program is as important as producing
+syntactically correct code.
+
+### Limitations When Accessing External Information
+
+Both ChatGPT and Gemini experienced limitations when
+accessing GitHub records or the presentation video.
+
+Earlier Gemini evaluations could not access the required
+repository materials and therefore could not provide
+numerical grades.
+
+Later Gemini evaluations reported accessing more repository
+documents and collaboration records, allowing a more
+detailed assessment.
+
+However, neither AI model could independently watch the
+finished YouTube presentation.
+
+These limitations affected the provisional grading results
+and demonstrated that AI assessments depend on the
+availability and accessibility of supporting evidence.
+
+We learned that an AI model should explicitly acknowledge
+missing information instead of generating unsupported
+conclusions.
+
+### Overall Lesson
+
+AI can accelerate research, debugging, testing, and
+documentation, but it cannot remove the need for human
+verification.
+
+As Computer Programming and Analysis students, we must
+understand programming fundamentals, software requirements,
+research methodology, and critical thinking to evaluate
+AI-generated outputs responsibly.
+
+The developer, not the AI coding agent, remains accountable
+for the quality and correctness of the final software.
+
+---
 
 ## B4. Overall Reflection
 
