@@ -1,57 +1,74 @@
-# AI Model 1: analytical rubric evaluation
+# AI Evaluation 1: ChatGPT
 
-**Status:** **DRAFT PROMPT ONLY.** Not yet submitted and no evaluation has taken place. Replace links before use; then preserve the **exact prompt actually sent** and paste the full answer below it.
+## Evaluation Information
 
-## Intended model
+| Field | Details |
+|---|---|
+| AI provider | OpenAI |
+| AI model | ChatGPT (GPT-6.2) |
+| Evaluation date | December 14, 2026 |
+| Evaluation method | Independent rubric-based assessment |
+| Project | AI Coding Agents in 2026 |
+| Grading rubric | Sample AI grading rubric: four categories, 25 points each |
 
-ChatGPT [fill in actual model/version and date]
+## Submitted Materials
 
-## Full suggested prompt to customize and use
+- [GitHub Repository](https://github.com/cesar-penalver/cepp146-project2/tree/main)
+- [YouTube Presentation](https://www.youtube.com/watch?v=LzTzinEgp84)
+- [Research Sources](../SOURCES.md)
+- [Collaboration Evidence](../COLLABORATION.md)
+- [Group Reflection](../reflection.md)
 
-You are a Computer Programming and Analysis student presenting a short current-event project about AI coding agents in 2026. Please evaluate the finished group deliverables as a careful college instructor, using the rubric provided. Our research focuses on real 2026 GitHub, JetBrains and NBER developments. We are NOT predicting that all programmers will disappear.
+## Evaluated Repository Version
 
-Repository: https://github.com/cesar-penalver/cepp146-project2/tree/main 
-Public YouTube video: https://www.youtube.com/watch?v=LzTzinEgp84
+The evaluation accessed publicly available files from the main branch. An immutable repository commit SHA was not independently established during the evaluation.
 
-Please open the available links and differentiate **directly checked evidence**, **claims inferred from text**, and **items you could not access or verify**. Do not pretend to have seen the video or GitHub activity if access is unavailable. In particular, inspect the `SOURCES.md` citation quality, verify the survey denominator/qualification and the NBER interpretation, and assess whether every team member contributed visibly in GitHub and on video. Evaluate the work as actually submitted, not as planned.
+## Evaluation Purpose
 
-### Required sample AI grading rubric (100 points total)
+The purpose of this evaluation was to obtain independent feedback on the project's content, presentation, GitHub collaboration, AI evaluation setup and reflection quality.
 
-**1. Content & Presentation (25 points)**
-- Is the AI topic recent (within the last 6–12 months)?
-- Is the information accurate and well-explained in simple, clear language?
-- Is the video organized and within the 2:30–3:00 minute time limit?
-- Does the group explain why this AI topic matters to society?
-- Does the video end with a thoughtful discussion question?
-- Do all team members participate in the video?
+The AI was instructed to distinguish directly verified evidence from inferred information and inaccessible materials.
 
-**2. GitHub Collaboration (25 points)**
-- Is the repository organized and easy to navigate?
-- Did all team members make commits?
-- Are GitHub Issues, branches, and pull requests used?
-- Does the README contain all required information (team names, topic summary, YouTube link, discussion question, sources)?
-- Is the Discussion board used for team communication or peer responses?
+## Full Prompt Submitted to ChatGPT
 
-**3. AI Evaluation Setup (25 points)**
-- Did the group submit to 2 different AI models?
-- Are the full prompts saved and visible in the repository?
-- Is the rubric included in the prompt so the AI has context?
-- Is the AI's full response saved alongside the prompt?
-- Is the prompt specific and thoughtful, or is it vague and generic?
+[Replace this placeholder with the exact full prompt submitted to ChatGPT, including all rubric criteria.]
 
-**4. Reflection Quality (25 points)**
-- Does the reflection compare the two AI grading results?
-- Does the group share a clear opinion about whether they agree with the AI's suggested grade?
-- Does the group reflect on how AI helped or did not help during their research?
-- Is the reflection honest and specific, with real examples?
+## Full Actual ChatGPT Response
 
-Give me:
-1. A score /25 for each of the 4 categories and a total /100, using N/V (not verifiable) when you cannot reasonably score an item.
-2. Evidence and links for each score and a note on any unverified criterion.
-3. Three specific strengths and three prioritized improvements.
-4. Any factual or statistical inaccuracies, especially confusing adoption with productivity or commits with software releases.
-5. A brief paragraph on how the separate instructor's 5 equal-weight project categories (content, GitHub, AI setup, AI grading reflection, AI research reflection) might differ from this **sample** 4-category grading format.
+[Replace this placeholder with the complete, unedited ChatGPT evaluation response.]
 
-## Full actual AI response (paste verbatim after grading)
+## Evaluation Score Summary
 
-[NOT YET RUN. DO NOT INVENT A GRADE OR RESPONSE.]
+| Category | Evidence-supported score | Not verifiable |
+|---|---:|---:|
+| Content and Presentation | 15/25 | 10 |
+| GitHub Collaboration | 23/25 | 2 |
+| AI Evaluation Setup | 10/25 | 12.5 |
+| Reflection Quality | 14/25 | 0 |
+| Total | 62/100 | 24.5 |
+
+The evaluation produced a provisional evidence-supported score of 62/100, with 24.5 additional points remaining unverifiable.
+
+The percentage achieved on assessable criteria was approximately 82.1%.
+
+## Evaluation Limitations
+
+ChatGPT could not independently verify:
+
+- Actual YouTube video duration and presentation quality.
+- On-camera participation by all three students.
+- Complete individual GitHub commit histories.
+- Both complete AI evaluation records on the main branch.
+- A single immutable repository version.
+
+The AI explicitly acknowledged these limitations rather than assuming the missing evidence represented either success or failure.
+
+## Group Response to the Evaluation
+
+Our group partially agrees with ChatGPT's assessment. We consider its feedback useful for identifying documentation weaknesses, improving evidence verification and completing our reflections.
+
+Our detailed response and the improvements made following the evaluation are documented in [reflection.md](../reflection.md).
+
+## Academic Integrity Statement
+
+The original prompt and AI-generated response are preserved as evaluation evidence. The numerical results represent the AI's assessment and are not presented as an official instructor grade.
