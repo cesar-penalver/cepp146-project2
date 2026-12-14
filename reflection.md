@@ -68,24 +68,103 @@ Our main lesson is that producing quality work and providing verifiable evidence
 
 # Part B: AI Research Assistance Reflection
 
-## B1. How You Used AI During Research
+## B1. How We Used AI During Research
 
-Prashanti reported using an AI agent to address an empty-list exception in a Python average-calculation function in [Discussion #1](https://github.com/cesar-penalver/cepp146-project2/discussions/1). She described testing the modified function and inspecting the diff.
+Our group used AI to support research verification, technical explanations, programming demonstrations and project evaluation.
 
-[Each member: identify the real tool, date, research or coding task, actual prompt or a clearly labeled paraphrase, and the resulting contribution. Link your evidence.]
+- **Cesar Penalver:** Used ChatGPT to review the project's research claims, evaluate the presentation materials and identify weaknesses in the repository documentation. Particular attention was given to distinguishing coding-agent adoption from productivity and coding activity from completed software releases.
+
+- **Jasmeen:** Contributed to the research and verification of adoption statistics, supporting evidence and AI evaluation. Her research documentation examined the JetBrains survey and NBER working paper, including the limitations of their findings. She also used Gemini to obtain an independent assessment of the project.
+
+- **Prashanti:** Used an AI coding agent to investigate and correct a Python function that produced an error when calculating the average of an empty list. She reported reviewing the generated changes, adding an edge-case test and evaluating the test results.
+
+We treated AI-generated information as a starting point for investigation rather than as a primary research source. Our project relied on original publications from GitHub, JetBrains and NBER to support its principal claims.
+
+Supporting evidence:
+
+- [Team Discussion #1](https://github.com/cesar-penalver/cepp146-project2/discussions/1)
+- [Jasmeen's Research and AI Evaluation Contributions](https://github.com/cesar-penalver/cepp146-project2/pull/19/files)
+- [Research Sources](SOURCES.md)
+- [Individual Team Contributions](COLLABORATION.md)
 
 ## B2. What Worked Well
 
-Prashanti's reported example illustrates how an agent can help diagnose and modify a small function. She reported that the empty-list test initially raised ZeroDivisionError and that three tests passed after the modification. These are her reported test results; add the actual test output or commit for independent verification.
+AI was particularly useful in three areas.
 
-[Add another genuine research example from Cesar or Jasmeen, explaining how a primary source confirmed or corrected the AI output.]
+### Research interpretation
+
+ChatGPT helped clarify the difference between technology adoption and software development productivity.
+
+For example, the JetBrains survey reported that 90% of surveyed professional developers used AI coding agents at work at least weekly, while 68% used them daily.
+
+These statistics describe how frequently developers use AI coding agents. They do not establish how much more productive those developers become.
+
+Similarly, our review of NBER Working Paper 35275 helped distinguish three different measurements: Git commits, projects and software releases. The estimated cumulative effects of autonomous coding agents were approximately 240%, 80% and 30%, respectively.
+
+This distinction helped us communicate that generating more code does not necessarily produce a proportional increase in finished software.
+
+### Programming and debugging
+
+Prashanti reported that an AI coding agent helped correct a Python average-calculation function that raised a ZeroDivisionError when given an empty list.
+
+Before the correction, the empty-list test failed. After the modification, she reported that all three tests passed.
+
+This example demonstrated how AI can assist developers with diagnosing errors, suggesting modifications and supporting iterative debugging.
+
+### Project organization and evaluation
+
+ChatGPT provided structured feedback that helped identify incomplete documentation, insufficient collaboration evidence and weaknesses in our reflection.
+
+Following this feedback, we improved our README, created a collaboration evidence document and expanded our reflection.
+
+These improvements demonstrated how AI can assist with quality assurance beyond the generation of programming code.
 
 ## B3. What Did Not Work Well
 
-Passing tests did not settle the question of what an average function should return for an empty collection. Prashanti reported that the AI agent returned zero without adequately justifying that choice. A programmer still needs to define the expected behavior and design tests that reflect it. This example is documented in Discussion #1.
+Despite its usefulness, AI presented several limitations that required human judgment and independent verification.
 
-[Confirm this reflects the actual demonstration; if the final video uses a different example, distinguish the exercises and provide evidence. Add any genuine research limitations or factual corrections.]
+### Incorrect or mismatched research references
+
+During its evaluation, Gemini referred to a different NBER working paper and a broader JetBrains survey rather than directly verifying the specific publications used in our project.
+
+This demonstrated that an AI-generated reference can appear credible while failing to support the exact claim being investigated.
+
+We learned that researchers must verify publication titles, dates, research populations, statistical measurements and original source links.
+
+### Technically working code does not guarantee correct behavior
+
+In Prashanti's debugging example, the AI coding agent corrected the empty-list exception by returning zero. However, it did not adequately explain why zero was the appropriate result.
+
+Although the modified function reportedly passed its tests, determining the correct behavior still required human judgment.
+
+For example, returning zero, returning None or raising a meaningful exception could represent different programming requirements.
+
+The appropriate solution depends on what the function is expected to accomplish, not simply whether it avoids crashing.
+
+### Limitations when accessing external information
+
+Both AI evaluations experienced limitations when accessing GitHub records or the presentation video.
+
+Gemini could not independently inspect the original submission, while ChatGPT could access several repository documents but could not watch the YouTube video.
+
+These limitations demonstrated that AI assessments depend on the availability and accessibility of evidence. An AI model should acknowledge missing information rather than generate unsupported conclusions.
 
 ## B4. Overall Reflection
 
-[Write the group's own conclusion: what changed in your workflow, whether AI saved time or introduced additional verification work, what you would change next time, and what each student learned. Explain why programming fundamentals, source checking and human review still matter.]
+Our research reinforced the importance of using AI as a complementary tool rather than as a replacement for human knowledge, critical thinking and professional responsibility.
+
+AI can help organize information, explain technical concepts, identify programming errors and provide structured feedback. However, it also introduces additional verification requirements.
+
+As Computer Programming and Analysis students, we recognize that programming fundamentals remain essential. Developers must understand data structures, algorithms, control flow, testing, debugging and software requirements before they can confidently evaluate AI-generated solutions.
+
+Our individual contributions highlighted different aspects of this responsibility:
+
+- **Cesar:** The importance of evaluating AI feedback, interpreting research accurately and providing clear supporting documentation.
+- **Jasmeen:** The importance of verifying research claims against original publications and ensuring that statistical findings are presented within their proper context.
+- **Prashanti:** The importance of inspecting AI-generated code, testing edge cases and determining whether a solution satisfies the intended requirements.
+
+In future projects, we would establish a consistent verification process from the beginning. This would include recording AI prompts and responses, documenting individual contributions, checking factual claims against primary sources, defining expected software behavior before accepting AI-generated changes and maintaining evidence of test results.
+
+Our conclusion is not that AI will eliminate programmers. Rather, AI coding agents are changing the software development process and increasing the importance of skills such as problem-solving, verification, debugging, security and human accountability.
+
+AI can assist with producing software, but developers remain responsible for ensuring that the software is accurate, reliable, secure and useful.
