@@ -25,9 +25,10 @@ Our conclusion is that coding agents can accelerate programming tasks, while def
 
 - [Video verification and speaking sections](presentation-materials/video-verification.md)
 - [Presentation script](presentation-materials/video-script.md)
-- [Slides](presentation-materials/ai-coding-agents-2026.pptx)
-- [Code demonstration](code-demos/README.md)
-
+- [Presentation slides](presentation-materials/ai-coding-agents-2026.pptx)
+- [Code demonstration overview](code-demos/README.md)
+- [Documented test results](code-demos/demo-results.md)
+  
 ## Discussion question
 
 If AI agents can generate, debug and test software, which programming skills should colleges prioritize to prepare the next generation of developers?
@@ -43,7 +44,31 @@ If AI agents can generate, debug and test software, which programming skills sho
 
 ## Project evidence
 
-- [Research notes](research-notes/)
-- [Collaboration evidence](COLLABORATION.md)
-- [AI evaluations](ai-evaluation/)
+### Research and presentation
+
+- [Research sources and claim mapping](SOURCES.md)
+- [Research and fact-checking log](research-notes/claim-verification.md)
+- [Presentation materials](presentation-materials/)
+- [Video verification](presentation-materials/video-verification.md)
+
+### Technical demonstration
+
+- [Demonstration overview](code-demos/README.md)
+- [Python implementation](code-demos/demo.py)
+- [Python test cases](code-demos/test_demo.py)
+- [Demonstration results](code-demos/demo-results.md)
+
+### AI evaluation and reflection
+
+- [ChatGPT evaluation](ai-evaluation/ai-model1.md)
+- [Google Gemini evaluation](ai-evaluation/ai-model2.md)
+- [Archived AI evaluations](ai-evaluation/archive/)
 - [Group reflection](reflection.md)
+
+### Collaboration and submission
+
+- [Individual collaboration evidence](COLLABORATION.md)
+- [GitHub Issues](https://github.com/cesar-penalver/cepp146-project2/issues)
+- [Pull requests](https://github.com/cesar-penalver/cepp146-project2/pulls)
+- [Group discussion](https://github.com/cesar-penalver/cepp146-project2/discussions/1)
+- [Submission checklist](SUBMISSION-CHECKLIST.md)
