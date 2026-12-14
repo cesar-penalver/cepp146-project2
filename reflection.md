@@ -24,7 +24,17 @@ The two accessible earlier assessments both emphasized source verification and h
 
 ## A4. Do You Agree With the AI's Grade?
 
-[State the group's actual agreement/disagreement with each assessment. For instance, consider whether incomplete visible reflection deserved a deduction and whether inability to play the video should be treated as N/V rather than failure. Support your position with a real file, commit or timestamp.]
+Our group partially agrees with the AI grading results.
+
+ChatGPT initially awarded our project a provisional score of 50.5/100. After improvements to our repository documentation, collaboration evidence and reflection, its second evaluation increased the evidence-supported score to 62/100, with 24.5 points remaining unverifiable.
+
+We agree with ChatGPT's positive assessment of our research quality, statistical interpretation and use of GitHub collaboration features. We also agree that our documentation and reflection needed further development.
+
+However, we do not believe that the provisional score necessarily represents the overall quality of our completed project. ChatGPT could not access the YouTube video or independently verify all individual commits and AI evaluation records. These limitations affected the number of points it could award.
+
+Gemini could not provide a numerical grade because it was unable to access the required project materials. We appreciate that it acknowledged these limitations instead of inventing results. However, its references to a different NBER working paper and a broader JetBrains survey reduced the relevance of its factual assessment.
+
+Our conclusion is that AI grading is useful for identifying weaknesses, improving documentation and encouraging critical thinking. However, its results depend on the quality and accessibility of the evidence provided. AI-generated grades should therefore be treated as formative feedback rather than a replacement for an instructor's assessment.
 
 ## A5. What Would You Do Differently?
 
