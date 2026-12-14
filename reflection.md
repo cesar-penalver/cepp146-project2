@@ -4,37 +4,202 @@
 
 # Part A: AI Grading Reflection
 
-## A1. AI Model 1: Summary
+## A1. AI Model 1: ChatGPT Evaluation Summary
 
-ChatGPT (GPT-6.2, December 14, 2026) reviewed accessible project documents, collaboration records and research sources. Its provisional sample-rubric scores were 13/25 for content, 19/25 for GitHub, 11.5/25 for AI setup and 7/25 for reflection. It reported 50.5 earned points and 25.5 points not verifiable. It recognized our balanced research and organized repository, but found incomplete reflection sections and difficulty confirming all commits and the actual video. This was an assessment of the repository before these corrections, not a grade of the corrected version.
+Our group used ChatGPT (GPT-6.2) on December 14, 2026, to obtain an independent assessment of our project using the four-category sample grading rubric.
 
-[Confirm this is the ChatGPT response your group will use, or replace this paragraph with the actual later evaluation and its scores. Link the saved full prompt and response.]
+ChatGPT evaluated the accessible repository documents, research publications, collaboration records, and group reflection.
 
-## A2. AI Model 2: Summary
+Our evidence-supported scores improved across three evaluations:
 
-A Gemini evaluation dated December 6 is visible in pull request #19. Its prompt was written before the video upload, and its response marked all four grading categories N/V because it could not inspect the submissions. It recommended verifying sources, making the final video accessible and preserving complete evaluation records.
+| Evaluation | Score |
+|---|---:|
+| Initial evaluation | 50.5/100 |
+| Second evaluation | 62/100 |
+| Third evaluation | 70/100 |
 
-[Run Gemini on the same finalized research/presentation snapshot used for Model 1. Replace or supplement the above with the actual result, date, model version if shown, evidence and scores. Do not invent a numeric result if Gemini reports N/V.]
+The third evaluation produced the following results:
 
-## A3. Comparison: What Was Similar? What Was Different?
+| Assessment Category | Score | N/V | Not Earned |
+|---|---:|---:|---:|
+| Content and Presentation | 15/25 | 10 | 0 |
+| GitHub Collaboration | 23/25 | 2 | 0 |
+| AI Evaluation Setup | 10/25 | 12.5 | 2.5 |
+| Reflection Quality | 22/25 | 0 | 3 |
+| **Total** | **70/100** | **24.5** | **5.5** |
 
-The two accessible earlier assessments both emphasized source verification and honest reporting of access limits. ChatGPT could inspect several repository documents and provided provisional numeric marks, while Gemini's earlier response did not provide a numerical grade because it could not inspect the files. Gemini discussed a different NBER working paper and a broader JetBrains survey, which did not directly validate our specific sources. This demonstrates why a source citation must match the exact claim being evaluated.
+ChatGPT identified several strengths in our project:
 
-[Compare the two final runs by category, specific feedback and evidence. Where one result is N/V, explain why a numerical difference cannot be calculated.]
+- Accurate interpretation of research findings.
+- Appropriate distinction between AI adoption and productivity.
+- Clear distinction between Git commits and software releases.
+- Effective repository organization and collaboration practices.
+- Substantial improvements in our group reflection.
 
-## A4. Do You Agree With the AI's Grade?
+However, ChatGPT could not independently verify the finished YouTube video, complete individual commit histories, or both final AI evaluation records.
+
+The third evaluation awarded 70 out of 75.5 assessable points, representing approximately 92.7% of the criteria it could evaluate.
+
+The results helped us identify areas requiring better documentation and supporting evidence rather than additional research.
+
+Supporting documents:
+
+- [Complete ChatGPT Evaluation](ai-evaluation/ai-model1.md)
+- [Initial ChatGPT Evaluation](ai-evaluation/archive/chatgpt-initial-evaluation.md)
+
+---
+
+## A2. AI Model 2: Gemini Evaluation Summary
+
+Our group also used Google Gemini to obtain an independent assessment using the same sample grading rubric.
+
+The initial Gemini evaluation could not access the required project materials and did not provide numerical grades. A subsequent attempt experienced similar accessibility limitations.
+
+Later evaluations were more successful. Gemini reported an evidence-supported score of 70.5/100, followed by 75.5/100 after improvements to our AI evaluation documentation.
+
+The latest Gemini evaluation was conducted on December 14, 2026, and reported inspecting the following repository snapshot:
+
+`f5b24d09e95dd9b3b8e1a5746f4eb8b6d45df5cd`
+
+The latest evaluation produced the following results:
+
+| Assessment Category | Score | N/V | Not Earned |
+|---|---:|---:|---:|
+| Content and Presentation | 12/25 | 12 | 1 |
+| GitHub Collaboration | 20.5/25 | 0 | 4.5 |
+| AI Evaluation Setup | 21.5/25 | 0 | 3.5 |
+| Reflection Quality | 21.5/25 | 0 | 3.5 |
+| **Total** | **75.5/100** | **12** | **12.5** |
+
+Gemini recognized several strengths:
+
+- High-quality citations and primary-source verification.
+- Accurate interpretation of the JetBrains adoption survey.
+- Appropriate interpretation of the NBER productivity research.
+- Individual GitHub contributions from all three team members.
+- A practical programming demonstration illustrating the importance of evaluating AI-generated code.
+
+Gemini also identified areas requiring improvement:
+
+- Incomplete AI evaluation records.
+- Broken documentation links and inconsistent filenames.
+- Research contributions not yet integrated into the main branch.
+- Remaining draft instructions in the reflection.
+- Inconsistencies between the presentation script and the documented programming demonstration.
+
+Gemini could not independently watch the finished YouTube video. Consequently, 12 points remained unverifiable.
+
+The latest evaluation awarded 75.5 out of 88 assessable points, representing approximately 85.8% of the criteria it could evaluate.
+
+Supporting documents:
+
+- [Complete Gemini Evaluation](ai-evaluation/ai-model2.md)
+- [Previous Gemini Evaluation](ai-evaluation/archive/gemini-70.5-evaluation.md)
+- [Evaluated Repository Snapshot](https://github.com/cesar-penalver/cepp146-project2/commit/f5b24d09e95dd9b3b8e1a5746f4eb8b6d45df5cd)
+
+---
+
+## A3. Comparison: Similarities and Differences
+
+Both AI models evaluated our project using the same four-category sample grading rubric. However, their results differed because of evidence accessibility, repository versions, and interpretations of individual grading criteria.
+
+### Comparative Results
+
+| Assessment Category | ChatGPT | Gemini |
+|---|---:|---:|
+| Content and Presentation | 15/25 | 12/25 |
+| GitHub Collaboration | 23/25 | 20.5/25 |
+| AI Evaluation Setup | 10/25 | 21.5/25 |
+| Reflection Quality | 22/25 | 21.5/25 |
+| **Evidence-Supported Total** | **70/100** | **75.5/100** |
+| Unverifiable Points | 24.5 | 12 |
+| Points Not Earned | 5.5 | 12.5 |
+| Performance on Assessable Criteria | 92.7% | 85.8% |
+| Maximum Potential Score Without Further Corrections | 94.5/100 | 87.5/100 |
+
+### Similarities
+
+Both models recognized the accuracy, relevance, and quality of our research.
+
+They agreed that our project correctly distinguishes:
+
+- AI coding-agent adoption from measured productivity.
+- Git commits from actual software releases.
+- Study-specific statistical estimates from universal conclusions.
+- AI-generated code from independently validated software.
+
+Both models also recognized that our project avoids unsupported predictions about programmers disappearing and instead emphasizes programming fundamentals, testing, debugging, security, and human accountability.
+
+Neither model could independently watch the finished YouTube presentation. Both appropriately acknowledged this limitation instead of inventing evidence about its duration, content, or individual participation.
+
+### Differences
+
+Gemini reported greater access to GitHub collaboration records, including individual commit counts, branches, pull requests, Issues, and repository file contents.
+
+ChatGPT awarded higher marks for GitHub Collaboration, while Gemini applied stricter expectations concerning repository navigation, unmerged contributions, open Issues, and formal pull request reviews.
+
+Gemini awarded significantly higher marks for AI Evaluation Setup because its later evaluation could inspect additional evaluation documentation.
+
+Although Gemini awarded a higher overall evidence-supported score, ChatGPT awarded a higher percentage of the points it could assess.
+
+These differences demonstrate that AI-generated grades depend not only on the quality of the submitted work but also on the accessibility of supporting evidence and the model's interpretation of the rubric.
+
+Because the models assessed different repository states, used different subcriterion weights, and did not have identical access to the evidence, their numerical results should not be interpreted as a controlled comparison of grading accuracy.
+
+### Lessons Learned from Comparing Both Models
+
+Using two independent AI models provided complementary feedback.
+
+ChatGPT was particularly useful for identifying research interpretation issues, improving documentation, and developing our critical reflection.
+
+Gemini's later evaluations provided more detailed feedback concerning repository organization, individual contributions, broken links, and incomplete evaluation records.
+
+However, the earlier Gemini evaluations demonstrated that AI can experience access limitations or refer to research publications that do not directly support the specific claims being investigated.
+
+We learned that using multiple AI models can improve the range of feedback received, but agreement between models does not automatically establish accuracy.
+
+Independent verification remains necessary.
+
+---
+
+## A4. Do We Agree with the AI Grading Results?
 
 Our group partially agrees with the AI grading results.
 
-ChatGPT initially awarded our project a provisional score of 50.5/100. After improvements to our repository documentation, collaboration evidence and reflection, its second evaluation increased the evidence-supported score to 62/100, with 24.5 points remaining unverifiable.
+We agree with ChatGPT's positive assessment of our research quality, statistical interpretation, and use of GitHub collaboration features. We also recognize the importance of the documentation gaps and incomplete reflection sections identified during its earlier evaluations.
 
-We agree with ChatGPT's positive assessment of our research quality, statistical interpretation and use of GitHub collaboration features. We also agree that our documentation and reflection needed further development.
+Gemini's later assessments provided additional useful feedback concerning repository navigation, individual contributions, AI evaluation documentation, and consistency between our presentation materials and programming demonstration.
 
-However, we do not believe that the provisional score necessarily represents the overall quality of our completed project. ChatGPT could not access the YouTube video or independently verify all individual commits and AI evaluation records. These limitations affected the number of points it could award.
+We agree that a collaborative academic project should provide clear and accessible evidence of its research, development activities, individual contributions, and completed deliverables.
 
-Gemini could not provide a numerical grade because it was unable to access the required project materials. We appreciate that it acknowledged these limitations instead of inventing results. However, its references to a different NBER working paper and a broader JetBrains survey reduced the relevance of its factual assessment.
+However, we do not believe that the provisional evidence-supported scores necessarily represent the overall quality of our completed project.
 
-Our conclusion is that AI grading is useful for identifying weaknesses, improving documentation and encouraging critical thinking. However, its results depend on the quality and accessibility of the evidence provided. AI-generated grades should therefore be treated as formative feedback rather than a replacement for an instructor's assessment.
+Neither AI model could independently watch the published YouTube presentation. In addition, the models had different levels of access to our GitHub repository and evaluated different repository versions.
+
+For example, ChatGPT initially could not independently verify Prashanti's individual commits, while Gemini's later evaluation reported finding 15 commits attributed to her on the main branch.
+
+This demonstrates how limitations in evidence accessibility can influence an AI-generated grade without necessarily indicating a weakness in the actual work.
+
+We also recognize that some deductions, such as the absence of formal pull request reviews or the presence of open Issues, reflect recommended professional software development practices rather than explicitly stated requirements of the sample grading rubric.
+
+Nevertheless, we consider these recommendations useful for improving our collaboration process.
+
+Following the AI feedback, we identified and implemented several improvements, including:
+
+- Clearer repository documentation.
+- Better evidence of individual contributions.
+- More complete AI evaluation records.
+- Stronger group reflections.
+- Improved verification of research claims.
+- Additional documentation supporting the finished presentation.
+
+Our conclusion is that AI grading is valuable as formative feedback. It can identify weaknesses, encourage critical thinking, and support continuous improvement.
+
+However, AI-generated grades must be interpreted within the limitations of the available evidence, repository accessibility, and the model's interpretation of the grading criteria.
+
+As Computer Programming and Analysis students, we recognize that the responsibility for verifying information, evaluating AI-generated conclusions, and making final decisions remains with humans.
+
+The final academic assessment remains the responsibility of the instructor.
 
 ## A5. What Would You Do Differently?
 
