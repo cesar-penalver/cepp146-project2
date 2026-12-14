@@ -56,5 +56,15 @@
 - End on exactly the same question shown in `README.md`.
 - Use sources on-screen for the 2026 numbers; do not read full URLs aloud.
 - Make sure all students appear and speak. Avoid AI-generated voices.
-- For slide 5, record a **real run** or label it an illustration. See `code-demos/README.md`.
+- For slide 5, record a **real run** or label it an illustration. See the [code demonstration documentation](../code-demos/README.md).
 - Do not read square-bracket production instructions aloud.
+
+## Related Final Submission Materials
+
+- [Final published video](https://www.youtube.com/watch?v=LzTzinEgp84)
+- [Actual video verification](video-verification.md)
+- [Research sources](../SOURCES.md)
+- [Code demonstration](../code-demos/README.md)
+- [Python implementation](../code-demos/demo.py)
+- [Documented test results](../code-demos/demo-results.md)
+- [Project overview](../README.md)
