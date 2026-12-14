@@ -1,29 +1,43 @@
 # AI Evaluation 1: ChatGPT
 
-## Evaluation Information
+## Latest Evaluation Information
 
 | Field | Details |
 |---|---|
 | AI provider | OpenAI |
 | AI model | ChatGPT (GPT-6.2) |
 | Evaluation date | December 14, 2026 |
-| Evaluation round | Third independent evaluation |
+| Evaluation round | Fourth evaluation |
 | Project | AI Coding Agents in 2026: How AI Is Transforming Software Development |
-| Grading rubric | Sample AI grading rubric: four categories, 25 points each |
-| Evaluated repository SHA | Not independently established |
+| Rubric | Original sample rubric, four categories worth 25 points each |
+| Repository SHA | Not independently established; evaluator reported retrieving inconsistent file versions |
+| Evidence-supported score | 86/100 |
+| Unverifiable points (N/V) | 13 |
+| Points not earned | 1 |
+| Performance on assessable criteria | 98.9% (86/87) |
+| Conditional maximum without further corrections | 99/100 |
 
-## Submitted Materials
+## Submitted Materials and Evaluation History
 
-- [GitHub Repository](https://github.com/cesar-penalver/cepp146-project2/tree/main)
-- [YouTube Presentation](https://www.youtube.com/watch?v=LzTzinEgp84)
-- [Research Sources](../SOURCES.md)
-- [Collaboration Evidence](../COLLABORATION.md)
-- [Group Reflection](../reflection.md)
-- [Initial ChatGPT Evaluation](archive/chatgpt-initial-evaluation.md)
+- [GitHub repository](https://github.com/cesar-penalver/cepp146-project2/tree/main)
+- [YouTube presentation](https://www.youtube.com/watch?v=LzTzinEgp84)
+- [Research sources](../SOURCES.md)
+- [Collaboration evidence](../COLLABORATION.md)
+- [Group reflection](../reflection.md)
+- [Gemini evaluation](ai-model2.md)
+- [Initial ChatGPT evaluation](archive/chatgpt-initial-evaluation.md)
+- [Previous ChatGPT evaluation (70/100)](archive/chatgpt-70-evaluation.md)
+
+| ChatGPT evaluation | Evidence-supported score |
+|---|---:|
+| Initial | 50.5/100 |
+| Second | 62/100 |
+| Third | 70/100 |
+| Fourth (latest) | 86/100 |
 
 ## Record provenance
 
-This record preserves the third ChatGPT evaluation, requested in the same conversation using the original rubric. The response below is transcribed into portable Markdown from the actual chat response. Interactive graphics, cards and chat-only citation markers are represented by ordinary text, tables and the available original links. This is a formatting-normalized transcript, not a byte-for-byte export. The historical scores and substantive findings are preserved; no new grading or verification has been performed for this archive.
+This file records the fourth ChatGPT evaluation from the same conversation using the original sample grading rubric. The original rubric is reproduced from the previous saved evaluation record. The actual follow-up instruction is quoted below. The response is transcribed into portable Markdown: interactive cards, charts and checklists are represented by text and tables, and chat-only citation identifiers are omitted. Original source URLs and repository links are retained where available. This is not a byte-for-byte chat export. Historical grading claims and results are preserved as the evaluator's reported findings, not newly verified findings. No new evaluation was performed to prepare this record.
 
 ## Full Original Evaluation Prompt
 
@@ -75,672 +89,443 @@ Give me:
 4. Any factual or statistical inaccuracies, especially confusing adoption with productivity or commits with software releases.
 5. A brief paragraph on how the separate instructor's 5 equal-weight project categories (content, GitHub, AI setup, AI grading reflection, AI research reflection) might differ from this **sample** 4-category grading format.
 
-The repeat of the evaluation prompt earlier in the conversation also included the following archival instruction:
+## Actual Follow-up Prompt Requesting the Fourth Evaluation
 
-> ## Full actual AI response (paste verbatim after grading)
->
-> [NOT YET RUN. DO NOT INVENT A GRADE OR RESPONSE.]
-
-The actual follow-up message requesting this third evaluation was:
-
-> run a new evaluation with the same prompt
+> run the evaluation again for a final result
 
 ---
 
-## Full Actual ChatGPT Response (Markdown transcript)
+## Full Actual ChatGPT Response (formatting-normalized Markdown transcript)
 
-# AI Current-Event Project: Third Independent Evaluation
+# Final project evaluation
 
 **Project:** AI Coding Agents in 2026: How AI Is Transforming Software Development  
-**Program:** Computer Programming and Analysis (CPA)  
 **Evaluator:** ChatGPT (GPT-6.2)  
 **Evaluation date:** December 14, 2026  
-**Evaluation method:** Same original sample grading rubric, four categories worth 25 points each.  
-**Repository:** [cepp146-project2](https://github.com/cesar-penalver/cepp146-project2)  
-**Presentation:** [YouTube video](https://www.youtube.com/watch?v=LzTzinEgp84)
+**Rubric:** Original four-category sample rubric, 100 points
 
----
+[GitHub repository](https://github.com/cesar-penalver/cepp146-project2) | [YouTube presentation](https://www.youtube.com/watch?v=LzTzinEgp84)
 
-## 1. Executive assessment
+## 1. Verification status
 
-The project has improved substantially since the previous two evaluations. The most significant improvement is the completion of the group's AI grading and AI research reflections.
+There is a significant improvement that I can now independently confirm: **both ChatGPT and Gemini evaluation records are accessible and contain the original grading prompt.**
 
-Using an alternative GitHub raw-content URL, I successfully retrieved the updated 133-line `reflection.md`. I independently confirmed that sections A4, A5 and B1–B4 now contain substantive content rather than empty instructions.
+However, some of the other publicly retrievable documents still show earlier versions. In particular, `reflection.md` contains the original draft instructions, and the research verification log still contains unfinished entries. This could indicate stale retrieved content or corrections that have not reached the published branch.
 
-The project demonstrates strong research skills, statistical literacy, collaborative development practices and a critical understanding of AI-assisted programming.
+I will distinguish these access discrepancies from confirmed deficiencies rather than assume your recent corrections were unsuccessful.
 
-The remaining concerns relate primarily to evidence accessibility, final AI evaluation documentation and minor unfinished sections.
+## 2. Corrections confirmed during this evaluation
 
-I could not independently access the newly completed `ai-model-1.md`, the second AI evaluation file or the YouTube video. These limitations must remain part of the grading assessment.
+Using alternative GitHub URLs, I was also able to retrieve your updated 207-line research verification log and the newly created code demonstration README.
 
-## 2. Overall grading results
+| Correction | Verification status |
+|---|---|
+| ChatGPT evaluation record | Verified updated |
+| Gemini evaluation record | Verified updated |
+| Video verification document | Verified present |
+| Research claim-verification log | Verified updated |
+| Code demonstration README | Verified present |
+| Reflection A1–A4 | Latest version not yet verified |
+| Reflection B2–B3 | Latest version not yet verified |
+| Individual collaboration | Evidence available for inspection |
+| Actual video playback | Not verifiable |
 
-**Third evaluation: evidence-supported score: 70/100. Provisional assessment.**
+The newly retrieved research log provides considerably stronger evidence of the research methodology, statistical qualifications and human verification process.
+
+## 3. Final grading results
+
+**Fourth ChatGPT evaluation: 86/100 (+16 points since previous ChatGPT evaluation).**
 
 | Category | Earned | N/V | Not earned |
 |---|---:|---:|---:|
-| Content & Presentation | 15/25 | 10 | 0 |
-| GitHub Collaboration | 23/25 | 2 | 0 |
-| AI Evaluation Setup | 10/25 | 12.5 | 2.5 |
-| Reflection Quality | 22/25 | 0 | 3 |
-| **Total** | **70/100** | **24.5** | **5.5** |
+| Content & Presentation | 14.5 | 10 | 0.5 |
+| GitHub Collaboration | 24.5 | 0 | 0.5 |
+| AI Evaluation Setup | 25 | 0 | 0 |
+| Reflection Quality | 22 | 3 | 0 |
+| **Total** | **86** | **13** | **1** |
 
-- Performance on assessable criteria: **92.7%** (70 of 75.5 assessable points).
-- Potential grade if all N/V marks are earned: **94.5%**, without additional corrections.
+- Performance on assessable criteria: 98.9%.
+- Potential score if all N/V criteria are satisfied: 99/100.
 
-The project is approaching full marks on the criteria I can independently assess.
+I retained the earlier ChatGPT subcriterion weighting approach for comparison. The original sample rubric does not prescribe individual subcriterion weights.
 
-The rubric does not provide individual subcriterion weights, so I have retained the weighting approach used in the previous assessment for consistency.
-
----
-
-## 3. Evidence verification
-
-| Evidence | Status |
-|---|---|
-| Repository structure | Verified |
-| Updated README.md | Verified |
-| SOURCES.md | Verified |
-| COLLABORATION.md | Verified |
-| Reflection A4 | Correction verified |
-| Reflection A5 | Correction verified |
-| Reflection B1 | Correction verified |
-| Reflection B2 | Correction verified |
-| Reflection B3 | Correction verified |
-| Reflection B4 | Correction verified |
-| Updated ai-model-1.md | N/V |
-| Archived initial ChatGPT evaluation | N/V |
-| Updated ai-model-2.md | N/V |
-| Earlier Gemini evaluation | Verified in PR #19 |
-| GitHub Issues | Verified |
-| GitHub branches and pull requests | Verified |
-| GitHub Discussions | Verified |
-| Cesar's initial commit | Verified |
-| Jasmeen's seven PR commits | Verified |
-| Prashanti's individual commits | N/V |
-| Written presentation script | Verified |
-| YouTube video playback | N/V |
-| Actual video duration | N/V |
-| Individual video participation | N/V |
-
-### Repository access limitation
-
-GitHub's standard pages and raw-content URLs returned different versions of certain files.
-
-The newest reflection was successfully retrieved through:
-
-[Updated reflection.md — raw content](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/reflection.md)
-
-I used this newer accessible version for the evaluation.
-
-However, I could not establish the immutable commit SHA of the entire submission. Therefore, this assessment represents the latest evidence I could retrieve, rather than a certified inspection of one specific repository snapshot.
+This is my final assessment of the evidence available during this evaluation, not a certified grade of a single immutable repository snapshot.
 
 ---
 
-## 4. Detailed rubric evaluation
-
-### Category 1: Content & Presentation
-
-**15/25; 10 points N/V.**
-
-| Criterion | Maximum | Earned |
-|---|---:|---:|
-| Recent AI topic | 5 | 5 |
-| Accuracy and clear explanation | 5 | 5 |
-| Video organization and duration | 4 | N/V |
-| Societal relevance | 5 | 5 |
-| Closing discussion question | 3 | N/V |
-| All members participate | 3 | N/V |
-| **Total** | **25** | **15** |
-
-#### Recent topic
-
-The group selected three genuine developments from 2026.
-
-| Development | Date | Verification |
-|---|---|---|
-| GitHub Copilot desktop application release | June 17, 2026 | Verified |
-| JetBrains coding-agent adoption research | August 2026 | Verified |
-| NBER Working Paper 35275 revision | September 2026 | Verified |
-
-All three satisfy the assignment's recency requirement.
-
-#### Accuracy and clarity
-
-The [updated README](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/main/README.md) provides a clear explanation of AI coding agents, research findings and human responsibilities.
-
-The group appropriately distinguishes between generating code, testing software and delivering reliable products.
-
-Its central argument is that AI coding agents change programming workflows without eliminating the need for human expertise.
-
-#### Societal relevance
-
-The corrected project connects AI coding agents to businesses, consumers, software reliability, security and professional accountability.
-
-This satisfies the requirement to explain why the technology matters beyond the programming profession.
-
-#### Presentation organization
-
-The [written presentation script](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/main/presentation-materials/video-script.md) demonstrates a logical presentation structure.
-
-**Planned presentation timeline**
-
-| Time | Topic |
-|---|---|
-| 0:00–0:23 | Introduction and research question |
-| 0:23–0:49 | GitHub developments |
-| 0:49–1:12 | JetBrains adoption statistics |
-| 1:12–1:40 | NBER productivity research |
-| 1:40–2:12 | Practical demonstration |
-| 2:12–2:37 | Implications for students |
-| 2:37–2:53 | Conclusion and discussion question |
-
-**Planned duration: 2:53.** Script timing only. Actual video duration remains N/V.
-
-The written discussion question is thoughtful and directly relevant to CPA students.
-
-> If AI agents can generate, debug and test software, which programming skills should colleges prioritize to prepare the next generation of developers?
-
-The question's presence in the script and README is verified. Its actual placement at the end of the finished video remains unverifiable.
-
-**Instructor feedback:** Excellent written content, relevant research and logical presentation planning. The remaining 10 marks depend on verification of the finished video.
-
----
-
-### Category 2: GitHub Collaboration
-
-**23/25; 2 points N/V.**
-
-| Criterion | Maximum | Earned |
-|---|---:|---:|
-| Repository organization | 5 | 5 |
-| Individual team commits | 5 | 3 + 2 N/V |
-| Issues, branches and pull requests | 5 | 5 |
-| README completeness | 5 | 5 |
-| Discussion board participation | 5 | 5 |
-| **Total** | **25** | **23** |
-
-#### Repository organization
-
-The repository provides a logical separation of research notes, code demonstrations, presentation resources, AI evaluations and documentation.
-
-```text
-cepp146-project2/
-├── ai-evaluation/
-├── code-demos/
-├── media-assets/
-├── presentation-materials/
-├── research-notes/
-├── README.md
-├── SOURCES.md
-├── COLLABORATION.md
-├── reflection.md
-└── SUBMISSION-CHECKLIST.md
-```
-
-The addition of `COLLABORATION.md` makes the project easier to evaluate and provides useful navigation to individual contributions.
-
-#### Directly verified individual contributions
-
-| Member | Authored commits | Discussion participation | Video participation |
-|---|---|---|---|
-| Cesar Penalver | Verified | Verified | N/V |
-| Jasmeen | 7 verified | Verified | N/V |
-| Prashanti | N/V | Verified | N/V |
-
-**Cesar Penalver:** His [initial repository commit](https://github.com/cesar-penalver/cepp146-project2/commit/65b50bf74f4b1501dbde841edcae175eee35b70e) was independently inspected. It establishes that Cesar initialized the repository. His participation in project coordination and discussions is also visible.
-
-**Jasmeen:** Seven authored commits are visible in [pull request #19](https://github.com/cesar-penalver/cepp146-project2/pull/19/commits), including research verification, link revisions and AI evaluation documentation.
-
-**Prashanti:** Her contributions to [Discussion #1](https://github.com/cesar-penalver/cepp146-project2/discussions/1) demonstrate meaningful engagement with programming fundamentals, AI-assisted debugging and test verification. However, her author-filtered commit history was inaccessible.
-
-#### Issues, branches and pull requests
-
-The following records establish that the group used GitHub collaboration tools:
-
-| Evidence | Purpose |
-|---|---|
-| [Issue #2](https://github.com/cesar-penalver/cepp146-project2/issues/2) | Research verification |
-| [Issue #3](https://github.com/cesar-penalver/cepp146-project2/issues/3) | Presentation quality assurance |
-| [Issue #9](https://github.com/cesar-penalver/cepp146-project2/issues/9) | Introduction and slides |
-| [Issue #12](https://github.com/cesar-penalver/cepp146-project2/issues/12) | Adoption statistics |
-| [Issue #13](https://github.com/cesar-penalver/cepp146-project2/issues/13) | Productivity research |
-| [Issue #14](https://github.com/cesar-penalver/cepp146-project2/issues/14) | Second AI evaluation |
-| [Pull request #19](https://github.com/cesar-penalver/cepp146-project2/pull/19) | Research contributions |
-
-The accessible records satisfy the rubric's requirements for using Issues, branches and pull requests.
-
-#### Remaining documentation corrections
-
-The [COLLABORATION.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/main/COLLABORATION.md) file still contains two minor problems:
-
-- Issue #14 appears under Prashanti's contributions, although it is associated with Jasmeen's work.
-- Stray pipe characters and incomplete Markdown table delimiters could interfere with the correct rendering of the individual contribution table.
-
-These issues should be corrected, although they do not invalidate the underlying collaboration evidence.
-
-#### README completeness
-
-The updated README contains all required information, including team names, research responsibilities, project summary, YouTube URL, sources and discussion question.
-
-**Instructor feedback:** Very strong collaboration documentation. Direct evidence of Prashanti's individual commits is the principal outstanding criterion.
-
----
-
-### Category 3: AI Evaluation Setup
-
-**10/25; 12.5 points N/V.**
+## 4. Content & Presentation: 14.5/25
 
 | Criterion | Maximum | Earned | N/V |
 |---|---:|---:|---:|
-| Two different AI models | 5 | 2.5 | 2.5 |
-| Complete prompts saved | 5 | 1.5 | 2.5 |
-| Rubric included | 5 | 2.5 | 2.5 |
-| Complete responses saved | 5 | 1.5 | 2.5 |
-| Specific and thoughtful prompts | 5 | 2 | 2.5 |
-| **Total** | **25** | **10** | **12.5** |
+| Recent AI topic | 5 | 5 | 0 |
+| Accurate and clear information | 5 | 4.5 | 0 |
+| Societal relevance | 5 | 5 | 0 |
+| Video organization and duration | 4 | 0 | 4 |
+| Closing discussion question | 3 | 0 | 3 |
+| All members participate | 3 | 0 | 3 |
+| **Total** | **25** | **14.5** | **10** |
 
-#### Evidence of actual AI evaluations
+### Research quality
 
-The project has used ChatGPT and Google Gemini for evaluation.
+The project successfully presents three relevant developments from 2026 and avoids sensationalist predictions about the disappearance of programmers.
 
-| Evaluation | Result | Evidence |
-|---|---|---|
-| Initial ChatGPT evaluation | 50.5/100 | Established through conversation and repository reflection |
-| Second ChatGPT evaluation | 62/100 | Established through conversation and repository reflection |
-| Initial Gemini evaluation | All categories N/V | Verified in PR #19 |
-| Third ChatGPT evaluation | 70/100 | Current evaluation |
-| Updated Gemini evaluation | N/V | Not independently accessed |
+I independently rechecked the three principal research sources:
 
-#### Prompt quality
+**S1. GitHub Copilot application**
 
-The evaluation prompts demonstrate strong prompt-engineering practices, including detailed grading criteria, primary-source verification, statistical interpretation and explicit instructions against inventing evidence.
+General availability on June 17, 2026, and support for agent-driven workflows, separate branches, validation and developer review are confirmed.
 
-The earlier Gemini prompt and response remain visible in [pull request #19](https://github.com/cesar-penalver/cepp146-project2/pull/19/files).
+[Original GitHub announcement](https://github.blog/changelog/2026-06-17-github-copilot-app-generally-available/)
 
-However, that Gemini evaluation was performed before the video was uploaded and could not assess the completed project.
+**S2. JetBrains adoption survey**
 
-#### Updated ChatGPT evaluation file
-
-The group reports that it has completed:
-
-`ai-evaluation/ai-model-1.md`
-
-I attempted to access this file through the GitHub interface and several raw-content URL formats. None returned the file contents.
-
-Consequently, I cannot independently award marks for its complete prompt, saved response or archival documentation.
-
-This is an access limitation, not a finding that the group failed to complete the file.
-
-#### Remaining requirements
-
-| Requirement | Status |
-|---|---|
-| Two different AI models used | Established |
-| Complete ChatGPT prompt preserved in current repository | N/V |
-| Complete ChatGPT response preserved in current repository | N/V |
-| Earlier Gemini evaluation preserved | Verified in PR |
-| New Gemini evaluation of corrected submission | N/V |
-| Both evaluations use the same project snapshot | Not established |
-| Prompt includes grading rubric | Verified for accessible evaluation |
-| Prompt requests critical evidence-based assessment | Verified |
-
-**Instructor feedback:** Strong evaluation methodology. The grade cannot increase substantially until the complete saved AI records become accessible for inspection.
-
----
-
-### Category 4: Reflection Quality
-
-**22/25; improvement of 8 points.**
-
-| Criterion | Maximum | Earned |
-|---|---:|---:|
-| Comparison of two AI grading results | 6 | 5 |
-| Agreement or disagreement with AI grades | 6 | 6 |
-| Reflection on AI research assistance | 6 | 5 |
-| Honest and specific examples | 7 | 6 |
-| **Total** | **25** | **22** |
-
-The updated [reflection.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/reflection.md) now contains a substantially completed group reflection.
-
-#### Part A: AI Grading Reflection
-
-| Section | Assessment |
-|---|---|
-| A1. ChatGPT evaluation summary | Partially completed |
-| A2. Gemini evaluation summary | Earlier evaluation documented |
-| A3. Comparison of evaluations | Meaningful comparison; final comparison pending |
-| A4. Agreement with AI grades | Excellent |
-| A5. Future improvements | Excellent |
-
-**A4: Agreement with the AI grades**
-
-The group now expresses a clear position of partial agreement with the AI assessments. It accepts criticism regarding incomplete documentation while recognizing that inaccessible evidence should not be interpreted automatically as poor performance.
-
-The reflection also appropriately explains the limitations of Gemini's evaluation.
-
-This section satisfies the corresponding rubric criterion.
-
-**A5: Future improvements**
-
-The group describes specific actions taken following AI feedback:
-
-- Improved README documentation.
-- Creation of collaboration evidence.
-- Review of research interpretations.
-- Expansion of the group reflection.
-- Improved future verification procedures.
-
-These improvements are linked to the earlier increase from 50.5 to 62 points. The reflection acknowledges that some marks remained unverifiable.
-
-#### Part B: AI Research Assistance Reflection
-
-| Section | Assessment |
-|---|---|
-| B1. How AI was used | Very good |
-| B2. What worked well | Excellent |
-| B3. What did not work well | Excellent |
-| B4. Overall reflection | Excellent |
-
-The group now identifies the contributions of all three members and discusses specific research, programming and evaluation experiences.
-
-The strongest example remains Prashanti's reported Python debugging exercise.
-
-1. **Initial problem:** An empty list produces a division-by-zero exception.
-2. **AI-generated correction:** The function returns zero instead of crashing.
-3. **Reported test result:** All three tests passed.
-4. **Human judgment:** Is returning zero actually the correct requirement?
-
-This demonstrates that a technically functioning solution does not necessarily satisfy the intended software requirements.
-
-The group's discussion and reflection document the experience, although I did not independently execute the tests.
-
-#### Why three points are still deducted
-
-The remaining weaknesses are relatively minor but important:
-
-| Outstanding issue | Deduction |
+| Usage frequency | Survey result |
 |---|---:|
-| A1–A3 do not yet compare the latest two evaluations of the finished project | 1 |
-| Original research prompts or evidence of individual AI-assisted research could be more specific | 1 |
-| Some reported programming outcomes lack direct test-output or commit links | 1 |
-| **Total** | **3** |
+| At least weekly usage | 90% |
+| Daily usage | 68% |
 
-Additionally, the beginning of the reflection still identifies the document as a working draft, and bracketed instructions remain in A1, A2 and A3.
+The published survey covered more than 15,000 professional developers. Your project correctly distinguishes adoption frequency from productivity.
 
-These should be removed once the new Gemini evaluation is incorporated.
+[Original JetBrains research](https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/)
 
-**Instructor feedback:** The reflection now demonstrates strong critical thinking, academic honesty and meaningful learning. It is close to achieving full marks.
+**S3. NBER Working Paper 35275**
 
----
-
-## 5. Factual and statistical accuracy audit
-
-### 5.1 SOURCES.md citation quality
-
-**9/10 — Supplementary citation-quality assessment. Strong academic referencing.**
-
-This supplementary assessment does not add additional points to the sample rubric.
-
-The [SOURCES.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/main/SOURCES.md) document continues to demonstrate strong source-to-claim mapping.
-
-| Citation practice | Assessment |
-|---|---|
-| Original publications | Excellent |
-| Direct URLs | Excellent |
-| Publication dates | Very good |
-| NBER paper number and DOI | Excellent |
-| Research limitations | Excellent |
-| Statistical interpretation | Excellent |
-| Individual access dates | Could improve |
-| Complete optional ACM citation | Could improve |
-
-The source document explicitly distinguishes product announcements, survey-based adoption and empirical productivity research.
-
-### 5.2 GitHub Copilot
-
-**Verdict: Accurate.**
-
-GitHub announced general availability of its Copilot desktop application on June 17, 2026.
-
-The announcement supports the group's description of agent sessions, isolated development branches, code review, validation and pull-request workflows.
-
-It does not establish that every developer achieves higher productivity. The group's interpretation correctly respects that limitation.
-
-### 5.3 JetBrains adoption survey
-
-**JetBrains Developer Ecosystem Survey 2026: More than 15,000 professional developers. Survey period: May–July 2026.**
-
-| Measure | Reported percentage |
-|---|---:|
-| At least weekly coding-agent use | 90% |
-| Daily coding-agent use | 68% |
-
-Daily users are included within the at-least-weekly population. These percentages are not additive.
-
-Both reported adoption figures are correct.
-
-#### Denominator and survey limitations
-
-The report describes a survey of more than 15,000 professional developers. Its population includes software engineers and certain AI, infrastructure, architecture, data and quality-assurance roles.
-
-JetBrains applies regional quotas and statistical reweighting to improve representation.
-
-However, the exact unweighted number of respondents answering the individual adoption question could not be established from the accessible report.
-
-| Interpretation | Verdict |
-|---|---|
-| 90% reported at least weekly use | Correct |
-| 68% reported daily use | Correct |
-| 90% of all programmers worldwide use agents | Overgeneralization |
-| 90% of programmers become more productive | Incorrect |
-| 68% of software is generated by AI | Incorrect |
-
-The project correctly interprets the survey as measuring adoption rather than productivity.
-
-### 5.4 NBER productivity research
-
-**Publication:** *Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools*
-
-**Authors:** Mert Demirer, Leon Musolff and Liyuan Yang.
-
-**Working paper:** 35275.
-
-**Date:** May 2026, revised September 2026.
-
-**DOI:** [10.3386/w35275](https://doi.org/10.3386/w35275)
-
-**Estimated cumulative effects of autonomous coding agents**
-
-| Measure | Estimated change |
+| Measurement | Estimated effect |
 |---|---:|
 | Git commits | +240% |
 | Projects | +80% |
 | Software releases | +30% |
 
-Study-specific estimates based on data from more than 500,000 GitHub developers and AI usage telemetry.
+These estimates are confirmed in the published abstract. The group correctly distinguishes coding activity from completed software delivery.
 
-The exact figures were corroborated through the paper's accessible abstract and bibliographic records.
+[Published working-paper abstract](https://ideas.repec.org/p/nbr/nberwo/35275.html)
 
-The central interpretation is correct: substantial increases in coding activity do not produce equivalent increases in delivered software.
+### Remaining deduction: 0.5 points
 
-For illustration:
+The retrieved production script describes a Python discount function, while the documented technical demonstration uses a `calculate_average()` function.
 
-| Measurement | Hypothetical baseline | Estimated resulting level |
-|---|---:|---:|
-| Commits | 100 | 340 |
-| Projects | 100 | 180 |
-| Releases | 100 | 130 |
+The distinction should be clarified by identifying which example actually appears in the finished recording.
 
-A 240% increase represents 340% of the baseline.
+### Video verification
 
-The group correctly avoids presenting the commit effect as a universal increase in developer productivity.
+Your verification document reports:
 
-The research also reports increases in the number of new applications without a corresponding increase in aggregate usage across four software marketplaces. This further supports the importance of distinguishing software production from software value.
-
-The publication remains a working paper. Its findings should not be treated as universally established causal effects.
-
-### 5.5 Overall factual assessment
-
-**No major factual inaccuracies were identified in the accessible written research.**
-
-The project appropriately distinguishes:
-
-| Research concept | What it establishes |
+| Requirement | Evidence |
 |---|---|
-| Product announcement | Technology capabilities |
-| Adoption survey | Frequency of reported use |
-| Commit measurements | Coding activity |
-| Software releases | Delivered software output |
-| Application usage | Actual use of software |
+| Required duration | 2:30–3:00 |
+| Reported actual duration | 2:59 |
+| Demonstration timestamp | 1:54 |
+| Discussion question timestamp | 2:44 |
+| Visibility | Reported public |
+| Individual participation | Timestamp table incomplete |
 
-The research does not support claims that all programmers will disappear, and the group does not make that prediction.
+The reported duration meets the assignment requirement. However, I could not play the actual YouTube video, and the retrieved verification document still contains pending verification entries.
 
-The factual accuracy of the finished video remains N/V because I could not watch it.
-
----
-
-## 6. Three specific strengths
-
-**1. Excellent research interpretation**
-
-The group uses credible original publications and distinguishes different forms of evidence. Its treatment of adoption statistics and software productivity is particularly strong for an introductory CPA project.
-
-**2. Substantial improvement in critical reflection**
-
-The revised reflection explains how the group used AI, identifies specific limitations and documents improvements made following feedback. It demonstrates critical engagement rather than unquestioning acceptance of AI-generated information.
-
-**3. Genuine collaborative development**
-
-The group has used GitHub Issues, branches, pull requests, commits and Discussions. Its dedicated collaboration document provides meaningful evidence of accountability and teamwork.
-
-## 7. Three prioritized improvements
-
-**1. Complete and verify the final AI evaluations.**
-
-Obtain the new Gemini evaluation, preserve both complete prompts and responses, and identify the repository snapshot used. Ensure both files are accessible on main.
-
-Update reflection sections A1–A3 to compare the latest actual assessments. Remove the working-draft notice and remaining placeholders.
-
-**2. Verify the finished video.**
-
-Provide the original recording, actual duration, transcript and individual speaking timestamps. Ensure that all three members appear and participate and that the presentation concludes with the discussion question.
-
-**3. Complete individual commit and research evidence.**
-
-Add direct commit SHA links for Prashanti and more substantive commits for Cesar. Correct the misattributed Issue #14, repair the collaboration table formatting and include supporting test results or actual research prompt examples.
+The 10 presentation-delivery points remain N/V rather than being treated as failed criteria.
 
 ---
 
-## 8. Sample rubric versus instructor's actual rubric
+## 5. GitHub Collaboration: 24.5/25
 
-| Category | Sample rubric | Instructor rubric |
+| Criterion | Maximum | Earned |
 |---|---:|---:|
-| Content and presentation | 25% | 20% |
-| GitHub collaboration | 25% | 20% |
-| AI evaluation setup | 25% | 20% |
-| AI grading reflection | Combined | 20% |
-| AI research reflection | Combined | 20% |
-| **Combined reflection weight** | **25%** | **40%** |
+| Repository organization | 5 | 4.5 |
+| All team members made commits | 5 | 5 |
+| Issues, branches and pull requests | 5 | 5 |
+| README completeness | 5 | 5 |
+| Discussion board participation | 5 | 5 |
+| **Total** | **25** | **24.5** |
 
-The instructor's actual rubric gives greater importance to critical reflection and the students' learning experiences.
+### Individual contributions
 
-The completion of A4, A5 and B1–B4 is therefore particularly valuable. These corrections may have an even greater positive effect on the instructor's assessment than on the sample AI grading rubric.
+For the first time in my evaluations, I could independently inspect specific commit evidence for all three members.
 
-The sample grade remains formative feedback rather than an official course grade.
+**Cesar Penalver**
 
----
+Repository initialization, project coordination, research interpretation and documentation.
 
-## 9. Progress across all three evaluations
+[Verified commit 65b50bf](https://github.com/cesar-penalver/cepp146-project2/commit/65b50bf74f4b1501dbde841edcae175eee35b70e)
 
-**Project improvement history:** Initial 50.5/100; second 62/100; third 70/100. Total improvement: **+19.5 points**. Current assessable performance: **92.7%**.
+**Jasmeen**
 
-| Category | Initial | Second | Current | Target |
-|---|---:|---:|---:|---:|
-| Content | 13 | 15 | 15 | 25 |
-| GitHub | 19 | 23 | 23 | 25 |
-| AI setup | 11.5 | 10 | 10 | 25 |
-| Reflection | 7 | 14 | 22 | 25 |
-| **Total** | **50.5** | **62** | **70** | **100** |
+Seven commits visible in PR #19, including research verification, presentation materials and AI evaluation work.
 
-The most significant improvement is reflection quality, which increased from 7/25 to 22/25.
+[Verified PR #19 commits](https://github.com/cesar-penalver/cepp146-project2/pull/19/commits)
 
-Differences in evidence accessibility and some earlier scoring decisions mean that these results should be interpreted as indicative improvement rather than a perfectly controlled comparison.
+**Prashanti**
 
-## 10. Remaining path to full marks
+Documented the AI-generated correction, misleading zero result, final `ValueError` implementation and reported successful tests.
 
-| Outstanding correction | Potential points |
+[Verified commit aa0afec](https://github.com/cesar-penalver/cepp146-project2/commit/aa0afec)
+
+### Previously reported commit counts
+
+These are the counts from Gemini's most recent historical evaluation, not newly verified totals:
+
+| Member | Commits on main, as reported by Gemini |
 |---|---:|
-| Verify actual video presentation | +10 |
-| Verify remaining individual commits | +2 |
-| Verify complete AI evaluation records | +12.5 |
-| Improve final AI evaluation setup | +2.5 |
-| Complete remaining reflection details | +3 |
-| **Total outstanding** | **+30** |
+| Cesar | 41 |
+| Prashanti | 15 |
+| Jasmeen | 2 |
 
-**Current evidence-supported score: 70/100.** Distribution: 70 already earned, 10 video, 2 GitHub, 15 AI evaluations, 3 reflection.
+Jasmeen has seven additional commits in PR #19.
 
-This is a theoretical route to full marks, not a guarantee that every outstanding criterion will receive maximum credit.
+### Collaboration tools
 
----
+The accessible GitHub pages show use of Issues, pull requests and team Discussions.
 
-## 11. Final instructor feedback
-
-The group has developed a credible, relevant and academically meaningful project about the changing role of AI coding agents in software development.
-
-Its research methodology, statistical interpretation and discussion of professional responsibilities demonstrate strong understanding of the topic. The group successfully avoids unsupported predictions about the disappearance of programmers and instead explains why programming fundamentals, testing and human accountability remain essential.
-
-The revised reflection represents a substantial improvement. It now provides meaningful examples of how AI supported the project, where it introduced limitations and why independent verification remains necessary.
-
-The remaining weaknesses primarily concern the accessibility and completeness of supporting evidence rather than the quality of the core research.
-
-| Area | Assessment |
+| Collaboration feature | Retrieved evidence |
 |---|---|
-| Research quality | Excellent |
-| Statistical interpretation | Excellent |
-| GitHub collaboration | Very good |
-| AI grading reflection | Very good |
-| AI research reflection | Excellent |
-| Final AI evaluation records | Partially verified |
-| Actual video presentation | N/V |
+| Issues | 6 open |
+| Pull requests | 1 open, 5 closed |
+| Research branch | Jasmeen's PR #19 |
+| Discussion #1 | 4 comments and 2 replies |
 
-**Provisional sample rubric grade: 70/100.** 24.5 points remain unverifiable. Performance on assessable criteria: 92.7%.
+I am not deducting marks simply because Issues remain open or a pull request has not been merged. The sample rubric requires the use of these collaboration tools, not that every Issue must be closed.
 
-**Final confidence statement:** Confidence is high regarding the accessible written research, corrected README, specific collaboration records and newly completed reflection sections. Confidence remains limited regarding the finished video, complete individual commit histories and updated AI evaluation files.
+### Remaining deduction: 0.5 points
 
-No marks have been awarded for evidence that could not be inspected. The project demonstrates strong academic potential and is approaching full marks on the independently assessable criteria.
+The retrieved `COLLABORATION.md` still contains formatting inconsistencies and incorrectly associates Issue #14 with Prashanti.
+
+Correcting the collaboration document and integrating Jasmeen's substantive research contributions would improve the final submission.
 
 ---
 
-## Evaluation record instructions
+## 6. AI Evaluation Setup: 25/25
 
-Save this third ChatGPT evaluation separately from the previous two:
+**Full marks.**
 
-```text
-ai-evaluation/
-├── archive/
-│   ├── chatgpt-initial-evaluation.md
-│   ├── chatgpt-second-evaluation.md
-│   └── gemini-initial-evaluation.md
-├── ai-model-1.md
-├── ai-model-2.md
-└── final-evaluation-prompt.md
+This is the most significant confirmed improvement.
+
+| Criterion | Earned |
+|---|---:|
+| Two different AI models used | 5/5 |
+| Full prompts saved | 5/5 |
+| Grading rubric included | 5/5 |
+| Full evaluation responses documented | 5/5 |
+| Specific and thoughtful prompts | 5/5 |
+| **Total** | **25/25** |
+
+Both evaluation records are now accessible:
+
+- [ChatGPT evaluation: 70/100](https://github.com/cesar-penalver/cepp146-project2/blob/main/ai-evaluation/ai-model1.md)
+- [Gemini evaluation: 75.5/100](https://github.com/cesar-penalver/cepp146-project2/blob/main/ai-evaluation/ai-model2.md)
+
+The retrieved documents include the original rubric, substantive responses, metadata, scores and verification limitations.
+
+The ChatGPT record properly discloses that its interactive formatting was converted to Markdown. It does not falsely claim to be an exact byte-for-byte transcript.
+
+No further evaluation runs are necessary to satisfy the two-model requirement.
+
+---
+
+## 7. Reflection Quality: 22/25
+
+| Criterion | Maximum | Earned | N/V |
+|---|---:|---:|---:|
+| Comparison of two AI evaluations | 6 | 5 | 1 |
+| Group agreement with AI grades | 6 | 6 | 0 |
+| Reflection on AI research assistance | 6 | 5 | 1 |
+| Honest and specific examples | 7 | 6 | 1 |
+| **Total** | **25** | **22** | **3** |
+
+### Strengths
+
+The available reflection and newly updated claim-verification document demonstrate:
+
+- Critical interpretation of AI-generated grades.
+- Recognition of AI research citation errors.
+- Understanding of evidence-access limitations.
+- Statistical literacy and verification against original publications.
+- Understanding that successful tests do not necessarily establish correct software behavior.
+
+### Technical reflection
+
+Prashanti's documented technical demonstration:
+
+**Original problem**
+
+```python
+return sum(numbers) / len(numbers)
 ```
 
-The latest `ai-model-1.md` can contain this third evaluation, preserving the previous 62/100 assessment in the archive.
+Empty input produces ZeroDivisionError.
 
-This is an actual new ChatGPT evaluation, not a Gemini evaluation. Gemini must still independently assess the project before we complete the two-model comparison.
+**Initial AI correction**
+
+```python
+if not numbers:
+    return 0
+```
+
+Prevents the exception but introduces misleading behavior.
+
+**Human-reviewed correction**
+
+```python
+if not numbers:
+    raise ValueError("Cannot average an empty list")
+```
+
+Explicitly rejects invalid input.
+
+This is a particularly effective demonstration for CPA students because it connects programming knowledge, testing, requirements and professional responsibility.
+
+The final solution and three reported successful tests are documented in the repository. I have not independently executed those tests.
+
+### Remaining 3 unverifiable points
+
+I could retrieve multiple versions of `reflection.md`, including an original 75-line template, a 42-line version and the substantially expanded 133-line version. However, none contained the complete latest A1–A4 replacement that compares the 70/100 and 75.5/100 results.
+
+This inconsistency indicates that I cannot establish which version currently represents the latest published snapshot.
+
+I am therefore withholding the final three reflection points as N/V until the latest version can be inspected.
 
 ---
 
-## Archive notes (added for the Markdown record; not part of the historical AI response)
+## 8. Factual and statistical accuracy audit
 
-The historical evaluation above refers to the hyphenated evaluation filenames that were used in the original conversation. The actual repository filenames subsequently reported by Gemini were `ai-model1.md` and `ai-model2.md`. This archive uses the actual filename without altering the historical evaluation text.
+| Research claim | Result |
+|---|---|
+| GitHub Copilot availability date | Verified |
+| JetBrains 90% weekly usage | Verified |
+| JetBrains 68% daily usage | Verified |
+| Survey population exceeding 15,000 developers | Verified |
+| NBER +240% commits | Verified via abstract |
+| NBER +80% projects | Verified via abstract |
+| NBER +30% releases | Verified via abstract |
+| Adoption distinguished from productivity | Correct |
+| Commits distinguished from software releases | Correct |
+| Human responsibility for software validation | Well-supported conclusion |
+| Script and technical demonstration alignment | Clarification required |
 
-The original response included chat-interface citations that are not portable to GitHub. The following research URLs were identified in the project and surrounding evaluation conversation, and are supplied here for navigation, not as new independent verification:
+No major factual or statistical inaccuracies were identified in the principal written research claims.
 
-- [GitHub Copilot app announcement](https://github.blog/changelog/2026-06-17-github-copilot-app-generally-available/)
-- [JetBrains AI coding-agent adoption research](https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/)
-- [NBER working paper 35275, RePEc record](https://ideas.repec.org/p/nbr/nberwo/35275.html)
+The exact number of respondents to JetBrains' individual adoption-frequency question remains unavailable, and the full underlying NBER statistical analysis was not independently reviewed.
 
-The actual Gemini evaluation obtained later is documented in [ai-model2.md](ai-model2.md). It was not available to the historical ChatGPT evaluator above.
+---
+
+## 9. Evaluation progress
+
+Historical ChatGPT and Gemini evidence-supported scores:
+
+| Round | ChatGPT | Gemini |
+|---|---:|---:|
+| Initial | 50.5 | N/A |
+| Second | 62 | N/A |
+| Third | 70 | 70.5 |
+| Fourth | 86 | 75.5 |
+
+Initial ChatGPT score: 50.5%. Total improvement: +35.5 points.
+
+| Category | Previous ChatGPT | Latest Gemini | Current ChatGPT |
+|---|---:|---:|---:|
+| Content | 15 | 12 | 14.5 |
+| GitHub | 23 | 20.5 | 24.5 |
+| AI Setup | 10 | 21.5 | 25 |
+| Reflection | 22 | 21.5 | 22 |
+| **Total** | **70** | **75.5** | **86** |
+
+These evaluations involve different repository versions, evidence accessibility and interpretations of the rubric, so improvements cannot be attributed exclusively to changes in project quality.
+
+## 10. Estimated grade using the instructor's actual rubric
+
+The instructor's rubric divides the project into five equal categories instead of four.
+
+Using the current findings, and estimating the two reflection categories separately:
+
+| Instructor's category | Maximum | Estimated earned |
+|---|---:|---:|
+| Content & Presentation | 20 | 11.6 |
+| GitHub Collaboration | 20 | 19.6 |
+| AI Evaluation Setup | 20 | 20 |
+| AI Grading Reflection | 20 | 18.3 |
+| AI Research Reflection | 20 | 16.9 |
+| **Estimated evidence-supported total** | **100** | **86.4** |
+
+This is an illustrative reweighting, not an official application of the instructor's detailed performance descriptors.
+
+The separate reflection categories emphasize precisely the areas your team has been improving.
+
+---
+
+## 11. Final actions to target 100%
+
+There are only four remaining areas in this assessment.
+
+Potential final score after outstanding corrections: 86/100 at the starting state of the original interactive checklist.
+
+| Remaining action | Potential recovery |
+|---|---:|
+| Verify all video requirements, including individual participation | +10 |
+| Confirm the latest reflection.md is published and accessible | +3 |
+| Clarify the script versus actual code demonstration | +0.5 |
+| Correct COLLABORATION.md formatting and contribution references | +0.5 |
+
+Potential recovery only. Selecting an item does not establish verification or award marks.
+
+### Verify your final published repository
+
+Run these commands to establish the exact final repository version:
+
+```bash
+git fetch origin
+
+git rev-parse origin/main
+
+git status
+
+git log origin/main -10 --oneline
+```
+
+Check the latest reflection:
+
+```bash
+git show origin/main:reflection.md | wc -l
+
+git show origin/main:reflection.md | grep -n "75.5"
+
+git show origin/main:reflection.md | grep -n "ValueError"
+```
+
+If both references appear in the relevant reflection sections, that will help establish that your latest corrections have reached the published branch.
+
+## 12. Final assessment
+
+| Measurement | Result |
+|---|---:|
+| Evidence-supported grade | 86/100 |
+| Assessable performance | 98.9% |
+| Confirmed deductions | 1 point |
+| Pending verification | 13 points |
+
+Your project's strongest areas are research accuracy, AI evaluation documentation and critical thinking about AI-generated software.
+
+The principal remaining obstacle is evidence verification rather than the quality of the underlying research.
+
+**My recommendation:** Do not undertake another major rewrite. Confirm the published reflection, finish the collaboration document, clarify the demonstration discrepancy and complete the video participation timestamps.
+
+The project demonstrates performance close to full marks on the criteria I can assess, with a potential 99/100 if the currently unverifiable criteria are satisfied and 100/100 if the two minor deductions are also resolved. The instructor's actual assessment remains decisive.
+
+---
+
+## Editorial navigation notes (not part of the original AI response)
+
+The links below identify project materials referenced in the historical response. They are provided for navigation and do not constitute new verification or establish which repository snapshot was evaluated.
+
+- [Project README](../README.md)
+- [Research source mapping](../SOURCES.md)
+- [Research claim-verification log](../research-notes/claim-verification.md)
+- [Code demonstration overview](../code-demos/README.md)
+- [Python implementation](../code-demos/demo.py)
+- [Python tests](../code-demos/test_demo.py)
+- [Documented test results](../code-demos/demo-results.md)
+- [Presentation script](../presentation-materials/video-script.md)
+- [Video verification](../presentation-materials/video-verification.md)
+- [Collaboration evidence](../COLLABORATION.md)
+- [GitHub Issues](https://github.com/cesar-penalver/cepp146-project2/issues)
+- [GitHub pull requests](https://github.com/cesar-penalver/cepp146-project2/pulls)
+- [Discussion #1](https://github.com/cesar-penalver/cepp146-project2/discussions/1)
+- [Group reflection](../reflection.md)
+
+The previous 70/100 ChatGPT evaluation is preserved separately in [archive/chatgpt-70-evaluation.md](archive/chatgpt-70-evaluation.md). The 75.5/100 Gemini evaluation is retained in [ai-model2.md](ai-model2.md). These scores are historical AI assessments and are not official instructor grades. The current 86/100 result should not be used to suggest that all video requirements were independently verified.
