@@ -1,415 +1,201 @@
 # AI Evaluation 2: Google Gemini
 
-## Evaluation information
+## Evaluation Information
 
 | Field | Details |
 |---|---|
 | AI provider | Google |
-| AI model | Gemini (specific model variant not identified in the response) |
+| Model | Gemini (specific variant not reported) |
 | Evaluation date | December 14, 2026 |
-| Project | AI Coding Agents in 2026: How AI Is Transforming Software Development |
-| Rubric | Sample AI grading rubric (4 categories × 25 points) | 
-| Repository SHA reported by Gemini | `958a4545fa3ed0f23de0fef5d02d96c9978788f7` |
-| Repository | [Evaluated snapshot](https://github.com/cesar-penalver/cepp146-project2/tree/958a4545fa3ed0f23de0fef5d02d96c9978788f7) |
-| Presentation | [YouTube video](https://www.youtube.com/watch?v=LzTzinEgp84) |
+| Project | AI Coding Agents in 2026 |
+| Rubric | Four categories, 25 points each |
+| Evaluated repository SHA | `f5b24d09e95dd9b3b8e1a5746f4eb8b6d45df5cd` (as reported by Gemini) |
 
-## Full prompt submitted to Gemini
+## Submitted Materials
 
-You are a careful college instructor evaluating a Computer Programming and Analysis group project about AI coding agents in 2026.
+- [Repository snapshot reported by Gemini](https://github.com/cesar-penalver/cepp146-project2/tree/f5b24d09e95dd9b3b8e1a5746f4eb8b6d45df5cd)
+- [YouTube presentation](https://www.youtube.com/watch?v=LzTzinEgp84)
+- [Previous Gemini evaluation](archive/gemini-70.5-evaluation.md)
 
-I have attached the actual project documents and supporting evidence because your previous evaluation could not access GitHub or YouTube.
+## Evaluation Score Summary
 
-Use the attached materials as the primary evidence for your evaluation. Do not refuse to evaluate accessible attachments simply because external links are inaccessible.
+| Category | Earned | N/V | Not earned |
+|---|---:|---:|---:|
+| Content & Presentation | 12 | 12 | 1 |
+| GitHub Collaboration | 20.5 | 0 | 4.5 |
+| AI Evaluation Setup | 21.5 | 0 | 3.5 |
+| Reflection Quality | 21.5 | 0 | 3.5 |
+| **Total** | **75.5** | **12** | **12.5** |
 
-## Project Information
+These are Gemini's historical results, not an official instructor grade. Its reported performance on assessable criteria was 85.8%, with a maximum potential score of 87.5/100 if all N/V criteria received full marks.
 
-Project: AI Coding Agents in 2026: How AI Is Transforming Software Development.
+## Record provenance
 
-Repository:
-https://github.com/cesar-penalver/cepp146-project2/tree/main
+The prompt below is reproduced from the original-prompt copy supplied in ChatGPT immediately before the student reported running it in Gemini. The response is preserved from the student's supplied text without changes. Repository access, commit attribution and external-source verification described in that response are Gemini's reported findings, not independently certified by this record.
 
-Public YouTube video:
-https://www.youtube.com/watch?v=LzTzinEgp84
+## Full Prompt Submitted to Gemini
 
-Team members:
+You are a Computer Programming and Analysis student presenting a short current-event project about AI coding agents in 2026. Please evaluate the finished group deliverables as a careful college instructor, using the rubric provided. Our research focuses on real 2026 GitHub, JetBrains and NBER developments. We are NOT predicting that all programmers will disappear.
 
-- Cesar Penalver
-- Jasmeen
-- Prashanti
+Repository: https://github.com/cesar-penalver/cepp146-project2/tree/main
 
-Our research focuses on real 2026 GitHub, JetBrains and NBER developments. We are NOT predicting that all programmers will disappear.
+Public YouTube video: https://www.youtube.com/watch?v=LzTzinEgp84
 
-## Evaluation Method
+Please open the available links and differentiate **directly checked evidence**, **claims inferred from text**, and **items you could not access or verify**. Do not pretend to have seen the video or GitHub activity if access is unavailable. In particular, inspect the `SOURCES.md` citation quality, verify the survey denominator/qualification and the NBER interpretation, and assess whether every team member contributed visibly in GitHub and on video. Evaluate the work as actually submitted, not as planned.
 
-Distinguish between:
+### Required sample AI grading rubric (100 points total)
 
-- Evidence directly inspected in the uploaded files.
-- Evidence independently verified through external sources.
-- Information reported by team members.
-- Items that remain not verifiable (N/V).
+**1. Content & Presentation (25 points)**
 
-The attached Git history was exported from the published main branch at the repository SHA identified in the evidence document.
-
-Do not treat a written presentation script as proof that the finished video follows that script.
-
-Do not invent evidence, commit hashes, test results, video timestamps or student participation.
-
-Conduct an independent assessment without adjusting your grades to match previous ChatGPT evaluations.
-
-## Required Sample AI Grading Rubric (100 Points Total)
-
-### 1. Content & Presentation (25 points)
-
-- Is the AI topic recent, within the last 6–12 months?
+- Is the AI topic recent (within the last 6–12 months)?
 - Is the information accurate and well-explained in simple, clear language?
 - Is the video organized and within the 2:30–3:00 minute time limit?
 - Does the group explain why this AI topic matters to society?
 - Does the video end with a thoughtful discussion question?
 - Do all team members participate in the video?
 
-### 2. GitHub Collaboration (25 points)
+**2. GitHub Collaboration (25 points)**
 
 - Is the repository organized and easy to navigate?
 - Did all team members make commits?
-- Are GitHub Issues, branches and pull requests used?
-- Does the README contain all required information, including team names, topic summary, YouTube link, discussion question and sources?
+- Are GitHub Issues, branches, and pull requests used?
+- Does the README contain all required information (team names, topic summary, YouTube link, discussion question, sources)?
 - Is the Discussion board used for team communication or peer responses?
 
-### 3. AI Evaluation Setup (25 points)
+**3. AI Evaluation Setup (25 points)**
 
-- Did the group submit to two different AI models?
+- Did the group submit to 2 different AI models?
 - Are the full prompts saved and visible in the repository?
 - Is the rubric included in the prompt so the AI has context?
 - Is the AI's full response saved alongside the prompt?
 - Is the prompt specific and thoughtful, or is it vague and generic?
 
-### 4. Reflection Quality (25 points)
+**4. Reflection Quality (25 points)**
 
 - Does the reflection compare the two AI grading results?
 - Does the group share a clear opinion about whether they agree with the AI's suggested grade?
 - Does the group reflect on how AI helped or did not help during their research?
 - Is the reflection honest and specific, with real examples?
 
-## Required Research Verification
+Give me:
 
-Inspect SOURCES.md and verify the following original publications where external access permits.
+1. A score /25 for each of the 4 categories and a total /100, using N/V (not verifiable) when you cannot reasonably score an item.
+2. Evidence and links for each score and a note on any unverified criterion.
+3. Three specific strengths and three prioritized improvements.
+4. Any factual or statistical inaccuracies, especially confusing adoption with productivity or commits with software releases.
+5. A brief paragraph on how the separate instructor's 5 equal-weight project categories (content, GitHub, AI setup, AI grading reflection, AI research reflection) might differ from this **sample** 4-category grading format.
 
-### GitHub
+---
 
-GitHub Copilot desktop application general availability, June 17, 2026.
+## Full Actual Gemini Response
 
-https://github.blog/changelog/2026-06-17-github-copilot-app-generally-available/
-
-### JetBrains
-
-2026 AI coding-agent adoption research.
-
-https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/
-
-Verify the survey population, methodological qualifications, reported 90% weekly adoption and 68% daily adoption.
-
-Distinguish adoption frequency from measured productivity.
-
-### NBER
-
-Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools.
-
-Mert Demirer, Leon Musolff and Liyuan Yang.
-
-NBER Working Paper 35275, May 2026, revised September 2026.
-
-https://www.nber.org/papers/w35275
-
-https://doi.org/10.3386/w35275
-
-https://ideas.repec.org/p/nbr/nberwo/35275.html
-
-Verify the reported estimated cumulative effects of autonomous coding agents:
-
-- Git commits: +240%.
-- Projects: +80%.
-- Software releases: +30%.
-
-Distinguish coding activity from delivered software. Do not interpret study-specific estimates as universal productivity improvements.
-
-Do not substitute unrelated research publications.
-
-## Required Evaluation Deliverables
-
-1. A score out of 25 for each category and a total out of 100.
-2. A detailed breakdown of earned, not earned and unverifiable points.
-3. Supporting evidence for each score, including relevant file names and commit identifiers.
-4. An assessment of each team member's individual contributions.
-5. Three specific strengths and three prioritized improvements.
-6. A factual and statistical accuracy audit.
-7. An explanation of how the instructor's five-category rubric differs from this sample rubric.
-8. Specific recommendations for satisfying any outstanding grading criteria.
-
-The instructor's actual five equal-weight categories are:
-
-- Content and Presentation: 20%.
-- GitHub Collaboration: 20%.
-- AI Evaluation Setup: 20%.
-- AI Grading Reflection: 20%.
-- AI Research Reflection: 20%.
-
-## Grading Integrity
-
-Report separately:
-
-- Evidence-supported score out of 100.
-- Unverifiable points.
-- Points not earned.
-- Percentage achieved on assessable criteria.
-- Maximum potential score if all unverifiable criteria receive full marks.
-
-Ensure that all point totals are mathematically consistent.
-
-Identify your AI model, evaluation date and evaluated repository SHA.
-
-If an attachment is accessible, assess its actual contents. If it is inaccessible, explicitly identify it.
-
-Do not award credit for this evaluation response being saved in the repository, because that action has not yet occurred.
-
-The rubric is explicitly included above and totals 100 points.
-
-Please evaluate all available evidence now and provide the complete assessment in Markdown.
-## Evaluation score summary
-
-| Category | Earned | N/V | Not earned |
-|---|---:|---:|---:|
-| Content & Presentation | 12/25 | 12 | 1 |
-| GitHub Collaboration | 20.5/25 | 0 | 4.5 |
-| AI Evaluation Setup | 16.5/25 | 0 | 8.5 |
-| Reflection Quality | 21.5/25 | 0 | 3.5 |
-| **Total** | **70.5/100** | **12** | **17.5** |
-
-Gemini reported 80.1% on assessable criteria and a maximum potential score of 82.5/100 if all N/V criteria received full marks, without further corrections. The response reports that it inspected the repository but could not watch the presentation. The group should distinguish Gemini's reported verification from its own independent checks.
-
-The score is historical evidence for the evaluated version and is not an official instructor grade. The response below is reproduced verbatim from the Gemini output supplied by the team. No grades or findings in that response have been changed. The complete original prompt must be inserted above before this record is submitted.
-
-## Full actual Gemini response
-
-# Independent Instructor Evaluation: AI Coding Agents in 2026
-
-## Evaluation Metadata
+# Instructor Evaluation: AI Coding Agents in 2026
 
 * **AI Model:** Gemini
 * **Evaluation Date:** December 14, 2026
-* **Project:** AI Coding Agents in 2026: How AI Is Transforming Software Development
-* **Repository:** [cesar-penalver/cepp146-project2](https://github.com/cesar-penalver/cepp146-project2/tree/main)
-* **Evaluated Repository Commit SHA (`main`):** `958a4545fa3ed0f23de0fef5d02d96c9978788f7` (`958a454`, committed December 14, 2026 at 21:31:27 UTC by `cesar-penalver`)
+* **Evaluated Repository Snapshot (`main`):** [f5b24d0](https://github.com/cesar-penalver/cepp146-project2/commit/f5b24d09e95dd9b3b8e1a5746f4eb8b6d45df5cd) (`f5b24d09e95dd9b3b8e1a5746f4eb8b6d45df5cd`, committed December 14, 2026 at 22:05:44 UTC)
 * **Public YouTube Video:** [https://www.youtube.com/watch?v=LzTzinEgp84](https://www.youtube.com/watch?v=LzTzinEgp84)
-* **Grading Rubric Applied:** Sample AI Grading Rubric (4 categories × 25 points = 100 points total)
 
 ---
 
-## Evidence Access & Verification Summary
+## Verification Scope & Evidence Classification
 
-To maintain grading integrity, every finding in this evaluation is classified into one of three categories:
-
-1. **Directly Checked Evidence:**
-   * **Repository files on `main` (at SHA `958a454`):** Full recursive file tree, [README.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/README.md), [SOURCES.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/SOURCES.md), [COLLABORATION.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/COLLABORATION.md), [reflection.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/reflection.md), [SUBMISSION-CHECKLIST.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/SUBMISSION-CHECKLIST.md), [ai-evaluation/ai-model1.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/ai-evaluation/ai-model1.md), [ai-evaluation/ai-model2.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/ai-evaluation/ai-model2.md), [ai-evaluation/archive/chatgpt-initial-evaluation.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/ai-evaluation/archive/chatgpt-initial-evaluation.md), [ai-evaluation/archive/gemini-second-attempt.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/ai-evaluation/archive/gemini-second-attempt.md), [code-demos/demo.py](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/code-demos/demo.py), [code-demos/test_demo.py](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/code-demos/test_demo.py), [code-demos/demo-results.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/code-demos/demo-results.md), [presentation-materials/video-script.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/presentation-materials/video-script.md), [research-notes/claim-verification.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/research-notes/claim-verification.md), and [research-notes/event-brief.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/research-notes/event-brief.md).
-   * **GitHub collaboration records (via GitHub REST API):** `main` commit history, contributor commit counts, all 5 branches, all 12 Issues, all 6 Pull Requests (including PR #19's 7 commits and 4 file diffs), PR review records for PRs #7, #11, and #19, and Discussion #1 plus all 6 comments.
-   * **External primary research sources:** GitHub Changelog (June 17, 2026), JetBrains Research Blog (August 2026), and the IDEAS/RePEc bibliographic record and abstract for NBER Working Paper 35275 (May 2026, revised September 2026).
-2. **Claims Inferred from Written Materials (Not Independently Demonstrated):**
-   * Planned video pacing (2:45–2:55) and speaker structure in `presentation-materials/video-script.md`.
-   * That ChatGPT produced a second 62/100 evaluation (summarized in `ai-evaluation/ai-model1.md` and `reflection.md`, but without the full prompt or response saved).
-   * Live execution of the `calculate_average` demo and test suite (documented in `code-demos/demo-results.md`, with valid matching code in `demo.py` and `test_demo.py`, though no terminal screenshot or video playback was verified).
-3. **Items Not Accessible or Independently Verifiable (N/V):**
-   * **YouTube video playback, duration, audio, visuals, and speaker participation** at [https://www.youtube.com/watch?v=LzTzinEgp84](https://www.youtube.com/watch?v=LzTzinEgp84) (the YouTube HTML shell loaded without exposing `ytInitialPlayerResponse`, duration, captions, or video stream).
-   * **Rendered visual content of binary slide files** (`presentation-materials/ai-coding-agents-2026.pptx` and `.pdf`, verified as present at 181,059 bytes and 86,945 bytes respectively, but not visually rendered).
-   * **Direct NBER PDF/landing page** (`nber.org/papers/w35275` returned an opt-out block; verified instead via the official RePEc/IDEAS record and secondary academic citations).
-   * **Peer responses posted in other student groups' GitHub Discussions** (outside this repository).
+* **Directly Checked Evidence:** All raw Markdown and Python files on `main` at SHA `f5b24d0` (`README.md`, `SOURCES.md`, `COLLABORATION.md`, `reflection.md`, `SUBMISSION-CHECKLIST.md`, `ai-evaluation/ai-model1.md`, `ai-evaluation/ai-model2.md`, `ai-evaluation/archive/chatgpt-initial-evaluation.md`, `ai-evaluation/archive/gemini-second-attempt.md`, `code-demos/demo.py`, `code-demos/test_demo.py`, `code-demos/demo-results.md`, `presentation-materials/video-script.md`, `research-notes/claim-verification.md`, `research-notes/event-brief.md`); GitHub REST API records for commits, contributors, branches, Issues, Pull Requests (including PR #19 commits and diffs, and PR review endpoints), and Discussion #1 comments; and external primary sources (GitHub Changelog, JetBrains Research Blog, and the IDEAS/RePEc record for NBER Working Paper 35275).
+* **Claims Inferred from Text:** Planned video pacing (2:45–2:55) in `video-script.md`; ChatGPT's reported 62/100 second evaluation (summarized in `ai-model1.md` and `reflection.md`, but without the full prompt or response saved); and live terminal execution of `code-demos/test_demo.py` (supported by matching code and `demo-results.md`, but not observed on screen).
+* **Items Not Accessible or Independently Verifiable (N/V):** Playback, runtime (2:30–3:00), narration clarity, on-screen visual/citation legibility, closing discussion question, and visible/audible participation of all three team members in the [YouTube video](https://www.youtube.com/watch?v=LzTzinEgp84) (page shell loaded without player metadata or stream); rendered visual slides in `presentation-materials/ai-coding-agents-2026.pptx` and `.pdf`; and peer responses posted in other groups' GitHub Discussions.
 
 ---
 
-## 1. Overall Score Summary & Grading Integrity Report
+## 1. Rubric Scores (Out of 100)
 
-| Rubric Category | Earned | Not Verifiable (N/V) | Not Earned | Max Points |
+| Category | Earned | N/V | Not Earned | Max |
 | :--- | ---: | ---: | ---: | ---: |
-| 1. Content & Presentation | 12.0 | 12.0 | 1.0 | 25.0 |
-| 2. GitHub Collaboration | 20.5 | 0.0 | 4.5 | 25.0 |
-| 3. AI Evaluation Setup | 16.5 | 0.0 | 8.5 | 25.0 |
-| 4. Reflection Quality | 21.5 | 0.0 | 3.5 | 25.0 |
-| **Total** | **70.5** | **12.0** | **17.5** | **100.0** |
+| 1. Content & Presentation | **12.0** | 12.0 | 1.0 | 25.0 |
+| 2. GitHub Collaboration | **20.5** | 0.0 | 4.5 | 25.0 |
+| 3. AI Evaluation Setup | **21.5** | 0.0 | 3.5 | 25.0 |
+| 4. Reflection Quality | **21.5** | 0.0 | 3.5 | 25.0 |
+| **Total** | **75.5** | **12.0** | **12.5** | **100.0** |
 
-* **Evidence-supported score:** **70.5 / 100**
-* **Unverifiable points (N/V):** **12.0 / 100** (all concentrated in YouTube video delivery criteria)
-* **Points not earned:** **17.5 / 100**
-* **Mathematical consistency check:** `70.5 + 12.0 + 17.5 = 100.0`
-* **Assessable criteria total:** **88.0 points** (`100.0 - 12.0`)
-* **Percentage achieved on assessable criteria:** **80.1%** (`70.5 / 88.0 = 80.11%`)
-* **Maximum potential score if all N/V criteria receive full marks:** **82.5 / 100** (`70.5 + 12.0`)
-
-*(Note: No credit is awarded for this Gemini evaluation being saved in the repository, because that commit has not yet occurred.)*
+* **Evidence-supported score:** **75.5 / 100** *(+5.0 points over SHA `958a454`, driven by committing the full Gemini evaluation in `ai-evaluation/ai-model2.md`)*
+* **Unverifiable points (N/V):** **12.0 / 100** (all video-delivery criteria)
+* **Points not earned:** **12.5 / 100**
+* **Percentage on assessable criteria (88.0 pts):** **85.8%** (`75.5 / 88.0`)
+* **Maximum potential score if all N/V criteria receive full marks:** **87.5 / 100** (`75.5 + 12.0`)
 
 ---
 
-## 2 & 3. Detailed Subcriterion Breakdown, Weighting & Supporting Evidence
+## 2. Evidence, Links & Unverified Criteria Notes
 
-Because the 100-point sample rubric does not prescribe fixed subcriterion weights within each 25-point category, subweights are allocated proportionally to each item's instructional importance: equal 5.0-point splits for Categories 2 and 3 (5 items each), a 6.0 / 6.0 / 6.5 / 6.5 split for Category 4 (4 items, slightly weighting research reflection and concrete examples), and a 4 / 5 / 5 / 4 / 3 / 4 split for Category 1 (6 items, weighting accuracy and video organization/timing highest).
+### 1. Content & Presentation — **12.0 / 25** *(12.0 N/V, 1.0 Not Earned)*
+* **Recent topic (4.0/4.0):** All three primary sources are verified from May–September 2026: [GitHub Copilot app GA (June 17, 2026)](https://github.blog/changelog/2026-06-17-github-copilot-app-generally-available/), [JetBrains Adoption Trends (August 2026)](https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/), and [NBER WP 35275 (May 2026, revised September 2026)](https://ideas.repec.org/p/nbr/nberwo/35275.html).
+* **Accuracy & clear explanation (3.5/5.0; 1.0 N/V, 0.5 Not Earned):** [README.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/README.md), [SOURCES.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/SOURCES.md), and [event-brief.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/research-notes/event-brief.md) explain coding agents clearly and accurately. **-0.5 Not Earned:** [video-script.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/presentation-materials/video-script.md) (Slide 5) and `event-brief.md` describe a Python *discount* function, whereas [code-demos/demo.py](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/code-demos/demo.py) and `demo-results.md` implement `calculate_average`. **1.0 N/V:** Spoken clarity and visual slide legibility cannot be verified.
+* **Video organization & 2:30–3:00 duration (0.0/5.0; 5.0 N/V):** Video playback and actual duration are inaccessible; the 2:53 script plan is not proof of final runtime.
+* **Societal relevance (3.5/4.0; 0.5 Not Earned):** Explains software safety/reliability for businesses and consumers (`README.md`), security/overreliance risks (`event-brief.md`), and college curriculum priorities (`video-script.md`). **-0.5 Not Earned:** Broader societal impacts beyond programmers/students receive only brief treatment in the script.
+* **Ending discussion question (1.0/3.0; 2.0 N/V):** The written question (*"If AI agents can generate, debug and test software, which programming skills should colleges prioritize to prepare the next generation of developers?"*) is thoughtful and consistent across documents, but its placement at the end of the published video is **N/V**.
+* **All team members participate in video (0.0/4.0; 4.0 N/V):** On-camera appearance and human-voice narration for Cesar, Jasmeen, and Prashanti cannot be verified without video playback.
 
-### Category 1: Content & Presentation — **12.0 / 25** *(12.0 N/V, 1.0 Not Earned)*
+### 2. GitHub Collaboration — **20.5 / 25** *(0.0 N/V, 4.5 Not Earned)*
+* **Repository organization (4.0/5.0; 1.0 Not Earned):** Clean folder structure (`ai-evaluation/`, `code-demos/`, `presentation-materials/`, `research-notes/`, `media-assets/`). **-1.0 Not Earned:** `README.md` contains two broken links (`presentation-materials/video-verification.md` and `code-demos/README.md` do not exist on `main`); `ai-evaluation/archive/chatgpt-initial-evaluation.md` links to `../ai-model-1.md` instead of `../ai-model1.md`; and `media-assets/preview.md` is an empty 1-byte file.
+* **All team members made commits (4.0/5.0; 1.0 Not Earned):** Directly verified via GitHub API: **Cesar (`cesar-penalver`)** authored 41 commits on `main` (39 cached in `/contributors` plus commits `6a138ad` and `f5b24d0`), **Prashanti (`vp6wgjc29d-hub`)** authored **15 substantive commits on `main`** (code demo, tests, demo results, reflection notes, claim verification), and **Jasmeen (`jasmeen10092007-svg`)** authored **2 minor profile-link commits on `main`** (`dabe236`, `dd06f39`) plus **7 substantive commits on unmerged [PR #19](https://github.com/cesar-penalver/cepp146-project2/pull/19)**. **-1.0 Not Earned** because Jasmeen's substantive research/evaluation work is still not integrated into `main`.
+* **Issues, branches & PRs (3.5/5.0; 1.5 Not Earned):** Verified 12 Issues (6 closed, 6 open), 5 branches, and 6 PRs (5 merged: #7, #11, #16, #17, #18; 1 open: #19). **-1.5 Not Earned:** PR #19 remains unmerged, 6 Issues (#2, #3, #9, #12, #13, #14) remain open, and **zero formal PR reviews or review comments** exist on any PR.
+* **README completeness (4.5/5.0; 0.5 Not Earned):** Contains team names/handles, summary, public YouTube URL, discussion question, and sources. **-0.5 Not Earned:** Two broken file links and first-name-only entries for Jasmeen and Prashanti (without student numbers noted in `SUBMISSION-CHECKLIST.md`).
+* **Discussion board (4.5/5.0; 0.5 Not Earned):** [Discussion #1](https://github.com/cesar-penalver/cepp146-project2/discussions/1) contains 6 substantive comments across all three members (Cesar: 1, Jasmeen: 1, Prashanti: 4). **-0.5 Not Earned:** Opening post still uses GitHub's default unedited `Welcome!` template.
 
-| Subcriterion | Max | Earned | N/V | Not Earned | Evidence & Rationale |
-| :--- | ---: | ---: | ---: | ---: | :--- |
-| Recent AI topic (6–12 months) | 4.0 | 4.0 | 0.0 | 0.0 | Directly verified: GitHub Copilot app GA (June 17, 2026), JetBrains survey (May–July 2026, published Aug 2026), NBER WP 35275 (May 2026, revised Sept 2026) — all within 3–7 months of Dec 14, 2026. |
-| Accurate & clearly explained | 5.0 | 3.5 | 1.0 | 0.5 | Written explanations in [README.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/README.md), [SOURCES.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/SOURCES.md), and [event-brief.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/research-notes/event-brief.md) are accurate, accessible, and nuanced. **-0.5 Not Earned:** internal mismatch between [video-script.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/presentation-materials/video-script.md) / `event-brief.md` (which describe a Python *discount* function) and [code-demos/demo.py](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/code-demos/demo.py) (which implements `calculate_average`). **1.0 N/V:** spoken clarity and on-screen slide legibility in the video cannot be verified. |
-| Video organized & 2:30–3:00 | 5.0 | 0.0 | 5.0 | 0.0 | **N/V:** YouTube playback and runtime are inaccessible. `video-script.md` targets 2:45–2:55 (ending at 2:53), but a written script is not proof of the finished video's actual runtime or editing quality. |
-| Explains why topic matters to society | 4.0 | 3.5 | 0.0 | 0.5 | Directly verified in `README.md` (businesses and consumers rely on safe, reliable software; programmers are not disappearing), `event-brief.md` (benefits vs. security/overreliance risks), and `video-script.md` (protecting sensitive information, college curriculum priorities). **-0.5 Not Earned:** broader societal stakes (consumer safety, privacy, public trust) are only a single sentence in `README.md` and are underdeveloped in the presentation script. |
-| Ends with thoughtful discussion question | 3.0 | 1.0 | 2.0 | 0.0 | **1.0 Earned:** The question (*"If AI agents can generate, debug and test software, which programming skills should colleges prioritize to prepare the next generation of developers?"*) is open-ended, specific, and consistent across `README.md`, `event-brief.md`, and `video-script.md`. **2.0 N/V:** Cannot verify that the finished YouTube video actually ends on this question. |
-| All team members participate in video | 4.0 | 0.0 | 4.0 | 0.0 | **N/V:** Cannot verify on-camera appearance or recorded human voices for Cesar, Jasmeen, and Prashanti in the published YouTube video. |
+### 3. AI Evaluation Setup — **21.5 / 25** *(0.0 N/V, 3.5 Not Earned)*
+* **Two different AI models (5.0/5.0):** Directly verified on `main`: Model 1 = ChatGPT (GPT-6.2, archived in [chatgpt-initial-evaluation.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/ai-evaluation/archive/chatgpt-initial-evaluation.md)) and Model 2 = Google Gemini (saved in [ai-evaluation/ai-model2.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/ai-evaluation/ai-model2.md) via commits `6a138ad` and `f5b24d0`).
+* **Full prompts saved & visible (3.5/5.0; 1.5 Not Earned):** Full prompts are saved in `ai-evaluation/ai-model2.md` and `archive/chatgpt-initial-evaluation.md`. **-1.5 Not Earned:** (1) [ai-evaluation/ai-model1.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/ai-evaluation/ai-model1.md) still has an unfilled placeholder (`[Replace this placeholder with the exact full prompt...]`) for the 62/100 ChatGPT run; and (2) `ai-evaluation/ai-model2.md` pastes the earlier attachment-based prompt above a response generated from the `raw.githubusercontent.com` prompt, and leaves a stale note (*"The complete original prompt must be inserted above before this record is submitted."*).
+* **Rubric included in prompt (4.5/5.0; 0.5 Not Earned):** Full 4 × 25 rubric is present in `ai-model2.md` and `archive/chatgpt-initial-evaluation.md`; **-0.5 Not Earned** because `ai-model1.md`'s prompt is still a placeholder (and `archive/gemini-second-attempt.md` omitted the rubric).
+* **Full AI response saved alongside prompt (3.5/5.0; 1.5 Not Earned):** Complete unedited Gemini response is saved in `ai-model2.md`, and initial ChatGPT transcript is in `archive/chatgpt-initial-evaluation.md`. **-1.5 Not Earned:** `ai-model1.md` still has a placeholder instead of ChatGPT's 62/100 response.
+* **Prompt specific & thoughtful (5.0/5.0):** Both saved prompts are rigorous, explicitly requiring evidence-tier separation, primary-source verification, statistical auditing, and rubric comparison.
 
----
-
-### Category 2: GitHub Collaboration — **20.5 / 25** *(0.0 N/V, 4.5 Not Earned)*
-
-All five criteria were directly inspected via the GitHub REST API and raw repository files.
-
-| Subcriterion | Max | Earned | N/V | Not Earned | Evidence & Rationale |
-| :--- | ---: | ---: | ---: | ---: | :--- |
-| Repository organized & easy to navigate | 5.0 | 4.0 | 0.0 | 1.0 | Clean folder architecture (`ai-evaluation/`, `code-demos/`, `presentation-materials/`, `research-notes/`, `media-assets/`). **-1.0 Not Earned:** (1) `README.md` contains two **broken links** to nonexistent files (`presentation-materials/video-verification.md` and `code-demos/README.md`, the latter also cited in `video-script.md`); (2) filename inconsistency between `ai-evaluation/ai-model1.md` / `ai-model2.md` on `main` vs. `ai-model-1.md` referenced in `ai-evaluation/archive/chatgpt-initial-evaluation.md` and the prompt; (3) `media-assets/preview.md` is an empty 1-byte placeholder. |
-| All team members made commits | 5.0 | 4.0 | 0.0 | 1.0 | Directly verified via GitHub `/contributors` on `main` (56 total commits): `cesar-penalver` (**39**), `vp6wgjc29d-hub` / Prashanti (**15**), `jasmeen10092007-svg` / Jasmeen (**2** on `main`, plus **7** on unmerged PR #19). **-1.0 Not Earned:** Jasmeen's only 2 commits on `main` (`dabe236`, `dd06f39`) are minor README profile-link edits, while her 7 substantive research/evaluation commits remain unmerged in PR #19. |
-| Issues, branches & pull requests used | 5.0 | 3.5 | 0.0 | 1.5 | Directly verified: 12 Issues (6 closed, 6 open) with assignees across all 3 members; 5 branches (`main`, `cesar-2026-event-and-definitions`, `feature/ai-agents-research`, `jasmeen-Survey-research-and-data`, `Prashanthi-Demo-limits-and-discussion`); 6 PRs (5 merged: #7, #11, #16, #17, #18; 1 open: #19). **-1.5 Not Earned:** PR #19 remains open/unmerged; 6 Issues (#2, #3, #9, #12, #13, #14) remain open; and **zero formal PR reviews or PR comments** were recorded on any PR (verified on PRs #7, #11, and #19; PRs #16–#18 were self-merged by Cesar within 12–18 seconds of creation). |
-| README contains all required info | 5.0 | 4.5 | 0.0 | 0.5 | Directly verified in [README.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/README.md): includes team names and GitHub handles, accurate topic summary, public YouTube URL, exact discussion question with Discussion #1 link, and all primary sources + `SOURCES.md`. **-0.5 Not Earned:** Two broken file links (`video-verification.md`, `code-demos/README.md`) and incomplete member identifiers (first names only for Jasmeen and Prashanti; no student numbers despite `SUBMISSION-CHECKLIST.md` noting them). |
-| Discussion board used | 5.0 | 4.5 | 0.0 | 0.5 | Directly verified in [Discussion #1](https://github.com/cesar-penalver/cepp146-project2/discussions/1): 6 substantive comments across all 3 members (Cesar: 1, Jasmeen: 1, Prashanti: 4) discussing AI code evaluation, debugging, and edge-case testing. **-0.5 Not Earned:** Discussion #1's opening post still retains GitHub's default unedited `Welcome!` boilerplate text, and peer responses to other class groups (noted in `SUBMISSION-CHECKLIST.md`) are not documented. |
-
----
-
-### Category 3: AI Evaluation Setup — **16.5 / 25** *(0.0 N/V, 8.5 Not Earned)*
-
-All evaluation files on `main` and in PR #19 were directly inspected. This is the largest point-loss area on `main`.
-
-| Subcriterion | Max | Earned | N/V | Not Earned | Evidence & Rationale |
-| :--- | ---: | ---: | ---: | ---: | :--- |
-| Submitted to 2 different AI models | 5.0 | 3.5 | 0.0 | 1.5 | Directly verified: Model 1 = ChatGPT (GPT-6.2, archived Dec 14 in [chatgpt-initial-evaluation.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/ai-evaluation/archive/chatgpt-initial-evaluation.md)); Model 2 = Google Gemini (Dec 6 in unmerged [PR #19](https://github.com/cesar-penalver/cepp146-project2/pull/19) `ai-model-2.md`, plus a second refusal in [gemini-second-attempt.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/ai-evaluation/archive/gemini-second-attempt.md)). **-1.5 Not Earned:** On `main`, [ai-evaluation/ai-model2.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/ai-evaluation/ai-model2.md) is still an unsubmitted `DRAFT PROMPT ONLY` template referencing Claude, and neither saved Gemini run evaluated the finalized submission. |
-| Full prompts saved & visible | 5.0 | 2.5 | 0.0 | 2.5 | Full prompt is saved for the *initial* ChatGPT run (`archive/chatgpt-initial-evaluation.md`) and for the Dec 6 Gemini run (unmerged PR #19). **-2.5 Not Earned:** On `main`, [ai-evaluation/ai-model1.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/ai-evaluation/ai-model1.md) contains only an unfilled placeholder (`[Replace this placeholder with the exact full prompt...]`), `ai-evaluation/ai-model2.md` contains unreplaced `[REPLACE_WITH_...]` placeholders, and `archive/gemini-second-attempt.md` omits the prompt completely. |
-| Rubric included in prompt | 5.0 | 3.5 | 0.0 | 1.5 | The complete 4 × 25 rubric is included verbatim in the archived initial ChatGPT prompt and the PR #19 Gemini prompt. **-1.5 Not Earned:** The prompt for the 62/100 ChatGPT reassessment in `ai-model1.md` is not saved, and `archive/gemini-second-attempt.md` explicitly notes that **no grading rubric was included** in that prompt. |
-| Full AI response saved alongside prompt | 5.0 | 2.5 | 0.0 | 2.5 | Full responses are saved for the initial ChatGPT run (formatted transcript in `archive/chatgpt-initial-evaluation.md`) and the Dec 6 Gemini run (in unmerged PR #19). **-2.5 Not Earned:** On `main`, `ai-evaluation/ai-model1.md` has a placeholder (`[Replace this placeholder with the complete, unedited ChatGPT evaluation response.]`) instead of the 62/100 response, and `ai-evaluation/ai-model2.md` reads `[NOT YET RUN. DO NOT INVENT A GRADE OR RESPONSE.]`. |
-| Prompt specific & thoughtful | 5.0 | 4.5 | 0.0 | 0.5 | Both saved prompts are unusually thoughtful: they enforce separation of verified/inferred/unverified evidence, forbid fabricating video or GitHub access, require source/statistical auditing (JetBrains denominator, NBER commit-vs.-release attenuation), and ask for comparison with the instructor's 5-category rubric. **-0.5 Not Earned:** Dec 6 Gemini prompt was run before the video was uploaded, and the second Gemini attempt omitted the rubric. |
+### 4. Reflection Quality — **21.5 / 25** *(0.0 N/V, 3.5 Not Earned)*
+* **Compares two AI grading results (4.0/6.0; 2.0 Not Earned):** [reflection.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/reflection.md) compares ChatGPT (50.5/100 and 62/100) with Gemini's Dec 6 `N/V` response. **-2.0 Not Earned:** Still carries the `**Working draft for team review.**` banner and unremoved bracketed template instructions in A1–A3, and has **not yet been updated** to incorporate the new 70.5/100 Gemini evaluation now saved in `ai-evaluation/ai-model2.md`.
+* **Clear opinion on agreeing with AI grade (5.5/6.0; 0.5 Not Earned):** Section A4 articulates a thoughtful, balanced stance ("partially agrees") and correctly treats AI scores as formative feedback rather than an official grade. **-0.5 Not Earned:** References ChatGPT's 62/100 score whose full text is still missing from `ai-model1.md`.
+* **Reflects on AI in research (6.0/6.5; 0.5 Not Earned):** Part B (B1–B4) thoroughly documents all three members' uses, benefits, and limitations of AI. **-0.5 Not Earned:** Omits Prashanti's final `ValueError` correction documented in `code-demos/demo.py` and `demo-results.md`.
+* **Honest & specific, with real examples (6.0/6.5; 0.5 Not Earned):** Uses concrete statistics, Prashanti's `ZeroDivisionError` edge case, and Gemini's earlier mismatched citations. **-0.5 Not Earned:** Leftover draft placeholders in `reflection.md` A1–A3 and two unfilled template cells in `research-notes/claim-verification.md`.
 
 ---
 
-### Category 4: Reflection Quality — **21.5 / 25** *(0.0 N/V, 3.5 Not Earned)*
+## 3. Three Specific Strengths & Three Prioritized Improvements
 
-Directly inspected in [reflection.md](https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/reflection.md).
+### Strengths
+1. **High-Integrity Citation & Claim Mapping (`SOURCES.md`):** Pairs primary 2026 sources (S1–S4) with explicit slide placements and **"Caution"** guardrails explaining what each source does *not* prove.
+2. **Real, Substantive Code-Evaluation Example (`code-demos/` & Discussion #1):** Prashanti's `calculate_average` demo—catching an AI fix that returned `0` for an empty list and replacing it with `raise ValueError`—directly illustrates why passing unit tests do not guarantee requirement correctness.
+3. **Rapid Iterative Use of AI Feedback:** Committing the full Gemini evaluation into `ai-evaluation/ai-model2.md` (`6a138ad`, `f5b24d0`) resolved the biggest gap in Category 3 and raised the evidence-supported score from 70.5 to 75.5/100.
 
-| Subcriterion | Max | Earned | N/V | Not Earned | Evidence & Rationale |
-| :--- | ---: | ---: | ---: | ---: | :--- |
-| Compares the two AI grading results | 6.0 | 4.0 | 0.0 | 2.0 | Sections A1–A4 substantively compare ChatGPT (50.5/100 initial, 62/100 revised) with Gemini (Dec 6 N/V), noting shared emphasis on source verification and access honesty, and contrasting numeric scoring vs. N/V and Gemini's mismatched NBER/JetBrains references. **-2.0 Not Earned:** The file still begins with `**Working draft for team review.**`, retains unremoved bracketed instructions in A1, A2, and A3, and compares a finalized ChatGPT run against a pre-video Gemini run rather than two evaluations of the same final snapshot. |
-| Clear opinion on agreeing with AI grade | 6.0 | 5.5 | 0.0 | 0.5 | Section A4 states a clear, well-reasoned position ("partially agrees"): validates ChatGPT's feedback on research quality and documentation gaps, explains why provisional scores understate completed work due to access limits, and appropriately treats AI scores as formative feedback. **-0.5 Not Earned:** Relies on ChatGPT's 62/100 reassessment whose full response is not yet saved in `ai-model1.md`. |
-| Reflects on how AI helped / did not help in research | 6.5 | 6.0 | 0.0 | 0.5 | Part B (B1–B4) is thorough, balanced, and documents all three members' uses of AI. Clearly separates helpful uses (clarifying adoption vs. productivity, diagnosing `ZeroDivisionError`, documentation QA) from genuine limitations (mismatched references in Gemini, technically passing code with wrong semantics, external-access barriers). **-0.5 Not Earned:** B2/B3 describe Prashanti's demo stopping at AI returning `0`, omitting her documented final correction to `raise ValueError` in `code-demos/demo.py` and `demo-results.md`. |
-| Honest & specific, with real examples | 6.5 | 6.0 | 0.0 | 0.5 | High specificity and honesty throughout: cites exact JetBrains (90%/68%) and NBER (+240%/+80%/+30%) figures, Prashanti's empty-list edge case, and Gemini's citation substitution error. **-0.5 Not Earned:** Unremoved draft instructions in `reflection.md` A1–A3 and two unfilled template cells in `research-notes/claim-verification.md` (`Record whether the AI correctly...`). |
-
----
-
-## 4. Individual Collaboration Assessment
-
-All GitHub metrics below are directly verified from the GitHub REST API at `main` SHA `958a454`.
-
-| Team Member | GitHub Account | Verified Commits on `main` | Unmerged Branch Commits | Issues Created / Assigned | Pull Requests | Discussion #1 Comments | Video Participation |
-| :--- | :--- | ---: | ---: | :--- | :--- | ---: | :--- |
-| **Cesar Penalver** | `cesar-penalver` | **39** | 0 (separate) | Created 6 (#2, #3, #8, #9, #10, #15); Assigned 6 (3 open, 3 closed) | 3 merged (#16, #17, #18) | 1 (plus thread creation) | N/V |
-| **Prashanti** | `vp6wgjc29d-hub` (`Prashanthi123`) | **15** | 0 (merged) | Created 3 (#4, #5, #6); Assigned 5 (1 open, 4 closed) | 2 merged (#7, #11) | 4 | N/V |
-| **Jasmeen** | `jasmeen10092007-svg` | **2** | **7** (PR #19) | Created 3 (#12, #13, #14); Assigned 5 (5 open, 0 closed) | 1 open (#19) | 1 | N/V |
-
-* **Cesar Penalver (`cesar-penalver`):** Repository owner and primary integrator. Authored **39 commits on `main`** spanning repo initialization (`65b50bf`), documentation (`README.md`, `COLLABORATION.md`, `SUBMISSION-CHECKLIST.md`, `reflection.md`), research logs, and AI evaluation archiving up through `958a454`. Opened and self-merged PRs #16, #17, and #18, initiated Discussion #1 and posed the team's framing question, and managed Issues #2, #3, #8, #9, #10, and #15. *Improvement area:* Avoid self-merging PRs without peer review, and review/integrate Jasmeen's PR #19.
-* **Prashanti (`vp6wgjc29d-hub`):** Strongest end-to-end technical and discussion workflow. Authored **15 substantive commits on `main`** (integrated via merged PRs #7 and #11, plus direct `main` commits `aa0afec` and `a00c72c` on Dec 1), building `code-demos/demo.py`, `test_demo.py`, `demo-results.md`, slide feedback, reflection notes, and the completed Dec 1 entry in `research-notes/claim-verification.md`. Most active in Discussion #1 (**4 substantive comments**), and closed all three of her self-created Issues (#4, #5, #6). *Improvement area:* Align `video-script.md` with her actual `calculate_average` demo so the script and code repository match.
-* **Jasmeen (`jasmeen10092007-svg`):** Genuine research and evaluation contributions, but **poorly integrated into `main`**. On `main`, she has only **2 minor commits** (`dabe236`, `dd06f39` on Nov 18, editing her README profile link). Her **7 substantive commits** (`10a89a8` through `d4a6fbf`, Nov 27–Dec 7) sit in **open, unmerged PR #19** (`jasmeen-Survey-research-and-data`), where she uploaded `SOURCES.md`, `claim-verification.md` (with her two Nov 27 verification rows), `video-script.md`, and `ai-model-2.md` (with her Dec 6 Gemini run)—all placed at the repository root rather than in their respective subdirectories. Contributed 1 comment in Discussion #1; all 3 of her created Issues (#12, #13, #14) remain open.
+### Prioritized Improvements
+1. **Finish `ai-evaluation/ai-model1.md` and Sync `reflection.md`:** Paste ChatGPT's exact prompt and full 62/100 response into `ai-model1.md`, replace the mismatched prompt/stale note in `ai-model2.md` with the exact prompt used for that response, remove the draft banner and bracketed prompts from `reflection.md`, and update A2/A3/A4 to compare ChatGPT (62/100) against the new Gemini evaluation (70.5/100).
+2. **Fix Broken Links & Script/Demo Mismatch:** Either add `presentation-materials/video-verification.md` and `code-demos/README.md` or remove those links from `README.md` and `video-script.md`; fix `../ai-model-1.md` in `archive/chatgpt-initial-evaluation.md`; and align `video-script.md` Slide 5 with `calculate_average` if that is what appears in the video.
+3. **Complete GitHub Workflow Cleanup:** Peer-review and integrate Jasmeen's research-log entries from PR #19 onto `main` (without duplicating root files), fill in Cesar's two placeholder cells in `research-notes/claim-verification.md`, close completed Issues (#9, #12, #13, #14), and check off `SUBMISSION-CHECKLIST.md`.
 
 ---
 
-## 5. Three Specific Strengths & Three Prioritized Improvements
+## 4. Factual & Statistical Accuracy Audit
 
-### Three Specific Strengths
-1. **Exceptional Source Discipline & Statistical Literacy (`SOURCES.md`):** Rather than dumping bare URLs, the group mapped each primary source (S1–S4) to specific slides and claims and included explicit **"Caution"** blocks warning against overgeneralization (e.g., distinguishing JetBrains' surveyed professional developers from all developers globally, and NBER's estimated cumulative effects from universal speedups).
-2. **Concrete, Honest Technical Critical Thinking (Prashanti's Demo & Reflection):** The `calculate_average` example in `code-demos/demo-results.md` and Discussion #1—where an AI fix returned `0` for an empty list so tests passed while hiding missing data, prompting a human-reviewed change to `raise ValueError`—is an exemplary demonstration of why "passing tests ≠ correct requirements".
-3. **Balanced, Evidence-Grounded Thesis:** The project avoids sensationalist claims that programmers will disappear, instead framing 2026 coding agents around supervised execution, human bottlenecks, verification, security, and evolving CPA curriculum priorities.
-
-### Three Prioritized Improvements
-1. **Priority 1 (Highest Impact) — Complete and Standardize `ai-evaluation/` on `main`:** Replace the two unfilled placeholders in `ai-evaluation/ai-model1.md` with the exact full prompt and unedited response for ChatGPT's final evaluation; replace the unsubmitted Claude draft template in `ai-evaluation/ai-model2.md` with an actual completed Gemini (or second-model) evaluation of the finalized repository (prompt + rubric + full response); and standardize filenames (`ai-model1.md` vs. `ai-model-1.md`) so archive links resolve.
-2. **Priority 2 — Clean Up `reflection.md`, Broken `README.md` Links, and Script/Demo Mismatch:** Remove the `Working draft for team review.` banner and all bracketed instructions in `reflection.md` (A1–A3), update A2/A3 to compare two finalized evaluations, and mention Prashanti's `ValueError` fix in B2/B3. Either create `presentation-materials/video-verification.md` and `code-demos/README.md` or remove those broken links from `README.md` and `video-script.md`. Reconcile `video-script.md` / `event-brief.md` (discount function) with `code-demos/demo.py` (`calculate_average`).
-3. **Priority 3 — Close Out GitHub Collaboration Hygiene:** Review and either merge (after moving root-level files into `ai-evaluation/` and `research-notes/` to avoid duplicates) or cleanly close PR #19 with a peer-review comment, ensuring Jasmeen's substantive research log entries are committed on `main`; close completed Issues (#9, #12, #13, #14, etc.) with brief closing notes; fill in Cesar's two placeholder cells in `research-notes/claim-verification.md`; and check off completed items in `SUBMISSION-CHECKLIST.md`.
+* **No major factual or statistical inaccuracies were found in `README.md`, `SOURCES.md`, or `reflection.md`.**
+* **GitHub (S1 — Verified):** Confirmed June 17, 2026 GA of the GitHub Copilot desktop app on macOS, Windows, and Linux with issue/PR/prompt-driven sessions, parallel branches/worktrees, diff review, integrated terminal/browser validation, and PR checks. Correctly treated as a vendor capability announcement.
+* **JetBrains (S2 — Verified):** Confirmed August 2026 report (*Developer Ecosystem Survey 2026*, >15,000 professional developers worldwide, May–July 2026) reporting **90% at-least-weekly** and **68% daily** work usage of local or remote AI coding agents (daily is a subset of weekly). Survey spans six coding roles (~90% Developer/Programmer/Software Engineer) and uses 8-language localization, regional quotas, and statistical reweighting. The group accurately qualifies the denominator ("surveyed professional developers") and explicitly distinguishes **adoption frequency from productivity**.
+* **NBER WP 35275 (S3 — Verified via RePEc/IDEAS):** Confirmed Demirer, Musolff, and Yang (May 2026, revised September 2026), matched event study of >500,000 GitHub developers + AI telemetry: autonomous coding agents show estimated cumulative effects of **+240% Git commits**, **+80% projects**, and **+30% actual releases** (elasticity of substitution = 0.23, reflecting human bottlenecks; marketplace app counts rose with no aggregate usage increase). The group correctly distinguishes **coding activity from shipped software** and avoids presenting study-specific working-paper estimates as universal productivity gains.
+* **Minor Citation Polish (`SOURCES.md`):** Add the author names for optional source S4 (*Agentic Much? Adoption of Coding Agents on GitHub*, DOI `10.1145/3822180`) and record individual access dates alongside the November 16, 2026 cut-off.
 
 ---
 
-## 6. Factual and Statistical Accuracy Audit
+## 5. Sample 4-Category Rubric vs. Instructor's 5 Equal-Weight Categories
 
-### Source 1: GitHub Copilot Desktop App (June 17, 2026) — **Verified Accurate**
-* **Primary Source Checked:** [GitHub Changelog (June 17, 2026)](https://github.blog/changelog/2026-06-17-github-copilot-app-generally-available/).
-* **Verification:** Confirms general availability on macOS, Windows, and Linux; starting sessions from issues, PRs, or prompts; parallel sessions across repositories on separate branches/worktrees; diff review, integrated terminal/browser validation, and PR creation with existing team checks and merge requirements (plus Canvases, Cloud automations, and BYO model/MCP support).
-* **Audit Verdict:** The group accurately summarizes the date and capabilities and appropriately cautions in `SOURCES.md` that a vendor release note establishes product capability rather than universal developer benefit.
-
-### Source 2: JetBrains AI Coding Agents Adoption Research (August 2026) — **Verified Accurate**
-* **Primary Source Checked:** [Bogdanov, M., JetBrains Research Blog (August 2026)](https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/).
-* **Verification:** Based on the **Developer Ecosystem Survey 2026** (10th edition, **more than 15,000 professional developers worldwide**, fielded **May–July 2026**). Confirms **90%** used AI coding agents (local or remote cloud) at work at least weekly, and **68%** used them daily (daily users are a subset of weekly users, not additive).
-* **Denominator & Methodological Qualifications:** JetBrains defines "professional developers" across six coding-involved roles (~90% Developer/Programmer/Software Engineer, plus AI/ML Engineer, DevOps/Infrastructure, Architect, Data Scientist/Engineer/Analyst, and QA Engineer), localized into 8 languages with regional quotas and statistical reweighting by region, employment status, programming language, and familiarity with JetBrains products.
-* **Adoption vs. Productivity:** These figures strictly measure **self-reported usage frequency (adoption)**, not code correctness, speed, or productivity.
-* **Audit Verdict:** The group's wording in `README.md`, `SOURCES.md`, `video-script.md`, and `reflection.md` is statistically sound and consistently qualifies the population ("surveyed professional developers") and measurement ("adoption, not productivity").
-
-### Source 3: NBER Working Paper 35275 (May 2026, Revised September 2026) — **Verified Accurate (via RePEc/IDEAS Abstract)**
-* **Primary Record Checked:** [IDEAS/RePEc Record for NBER WP 35275](https://ideas.repec.org/p/nbr/nberwo/35275.html) (`doi:10.3386/w35275`), corroborated by secondary summaries. *(Direct `nber.org` page was access-restricted.)*
-* **Verification:** Authors Mert Demirer, Leon Musolff, and Liyuan Yang; *Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools*; May 2026 (revised September 2026). Uses a matched event-study design on **more than 500,000 GitHub developers** combined with AI usage telemetry.
-  * Commits cumulative effects across generations: autocomplete **+30%**, interactive coding agents **+180%**, autonomous coding agents **+240%**.
-  * Attenuation for autonomous coding agents: **+240% commits**, **+80% projects**, **+30% actual releases** (corresponding to 3.4×, 1.8×, and 1.3× baseline levels).
-  * Mechanism: Consistent with the weak-link hypothesis / human bottlenecks (estimated elasticity of substitution = **0.23** between AI and human effort, indicating strong complementarities). Across four major software marketplaces, new apps rose sharply with no increase in total usage.
-* **Audit Verdict:** The group accurately distinguishes coding activity (commits) from delivered software (releases), correctly labels the numbers as study-specific estimated cumulative effects from a non-peer-reviewed working paper, and avoids universal productivity generalizations. *(Optional enhancement: citing the 0.23 elasticity of substitution or the marketplace usage finding would further strengthen the analysis.)*
-
-### Citation Quality & Optional Source S4
-* `SOURCES.md` is strong for a college CPA project. Minor polish: add the author list for optional source S4 (*Agentic Much? Adoption of Coding Agents on GitHub*, ACM TOSEM, DOI `10.1145/3822180`) and replace the single global cut-off date with per-source access dates.
-
----
-
-## 7. Sample 4-Category Rubric vs. Instructor's 5-Category Rubric
-
-The sample AI rubric distributes 100 points equally across **four 25% categories** (Content & Presentation, GitHub Collaboration, AI Evaluation Setup, and a combined Reflection Quality category), whereas the instructor's actual marking rubric divides the project into **five equal 20% categories** (Content & Presentation, GitHub Collaboration, AI Evaluation Setup, **AI Grading Reflection**, and **AI Research Reflection**). This structural shift reduces the weight of each of the first three categories from 25% to 20% while **increasing total reflection weight from 25% to 40%**. Crucially, splitting reflection into two separate 20% categories prevents a strong AI Research Reflection (Part B, where this group currently excels) from masking an incomplete AI Grading Reflection (Part A, where unremoved draft placeholders and an unfinalized Model 2 comparison currently cost marks). In short, completing `ai-evaluation/` and Part A of `reflection.md` carries disproportionate weight under the instructor's actual grading scheme.
-
----
-
-## 8. Final Checklist to Satisfy Every Outstanding Grading Criterion
-
-To close the remaining **17.5 points not earned** and make the **12.0 N/V points** straightforward for the instructor to verify:
-
-1. **Finalize `ai-evaluation/ai-model1.md`:** Paste the exact full prompt (including rubric) and complete unedited response for ChatGPT's final evaluation; remove both `[Replace this placeholder...]` lines.
-2. **Finalize `ai-evaluation/ai-model2.md`:** Replace the Claude draft template with the exact full prompt (including rubric) and complete unedited response from a second AI model (e.g., this Gemini evaluation once committed). Fix the `../ai-model-1.md` link in `ai-evaluation/archive/chatgpt-initial-evaluation.md` to `../ai-model1.md`.
-3. **Clean Up `reflection.md`:** Delete the `Working draft for team review.` line and all bracketed instructions in A1, A2, and A3; update A2/A3 to compare the two finalized evaluations side by side; and note Prashanti's final `ValueError` fix in B2/B3.
-4. **Fix Broken Links & Script/Demo Mismatch:** Either create `presentation-materials/video-verification.md` (listing exact final runtime and timestamped speaking segments for Cesar, Jasmeen, and Prashanti) and `code-demos/README.md`, or remove those links from `README.md` and `video-script.md`. Update Slide 5 of `video-script.md` (or add a note) if the recorded video demonstrates `calculate_average` rather than a discount function.
-5. **Integrate PR #19 & Close Issues:** Add a peer-review comment to PR #19, merge Jasmeen's research-log entries into `research-notes/claim-verification.md` on `main` (without duplicating files at the repo root), fill in Cesar's two placeholder cells in `claim-verification.md`, close completed Issues (#9, #12, #13, #14), and update `README.md` with full team names (and student numbers if required by the course) plus `SUBMISSION-CHECKLIST.md`.
-6. **Confirm Public YouTube Video Compliance:** Verify without login that [https://www.youtube.com/watch?v=LzTzinEgp84](https://www.youtube.com/watch?v=LzTzinEgp84) is **Public**, runs between **2:30 and 3:00**, features all three members speaking with human voices, displays legible on-screen citations, and ends on the exact discussion question in `README.md`.
+While this sample rubric assigns **25% each** to four categories (combining both reflections into a single 25-point *Reflection Quality* bucket), the instructor's actual rubric weights **five equal 20% categories**: Content & Presentation, GitHub Collaboration, AI Evaluation Setup, **AI Grading Reflection**, and **AI Research Reflection**. This lowers each of the first three categories from 25% to 20% while **expanding total reflection weight from 25% to 40%**. Because AI Grading Reflection (Part A) and AI Research Reflection (Part B) are graded separately at 20% each, the group's strong Part B research reflection can no longer offset the unremoved draft placeholders and outdated Gemini summary in Part A—making updating Part A of `reflection.md` the single highest-leverage edit for the actual course grade.
 
 ## Sources
-- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/commits
-- raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/README.md
+- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/commits?sha=main&per_page=15
 - api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/git/trees/main?recursive=1
-- raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/ai-evaluation/ai-model1.md
-- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/branches
-- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/issues?state=all
-- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/contributors
-- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/discussions/1/comments
-- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/pulls/19/files
+- raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/README.md
+- raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/ai-evaluation/ai-model2.md
 - GitHub Copilot app generally available - GitHub Changelog — https://blog.github.com/changelog/2026-06-17-github-copilot-app-generally-available/
 - AI Coding Agents: Adoption Trends - The JetBrains Blog — https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/
 - Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools — https://ideas.repec.org/p/nbr/nberwo/35275.html
-- raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/presentation-materials/video-script.md
-- raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/code-demos/demo-results.md
-- raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/code-demos/demo.py
-- raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/code-demos/test_demo.py
--  - YouTube — https://www.youtube.com/watch?v=LzTzinEgp84
-- AI coding tools raised code output far more than software released - AI-first company — https://www.ai-first.company/evidence/studies/writing-code-vs-shipping-code/
-- raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/research-notes/event-brief.md
-- raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/ai-evaluation/archive/chatgpt-initial-evaluation.md
-- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/pulls/19/commits
-- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/commits?sha=main&author=jasmeen10092007-svg
-- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/pulls/11/reviews
-- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/pulls/7/reviews
-- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/pulls/19/reviews
-- raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/SUBMISSION-CHECKLIST.md
-- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/discussions
-- raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/ai-evaluation/archive/gemini-second-attempt.md
-- raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/ai-evaluation/ai-model2.md
-- raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/reflection.md
-- raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/research-notes/claim-verification.md
-- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/commits?sha=main&author=vp6wgjc29d-hub
 - raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/SOURCES.md
-- Writing Code vs. Shipping Code: commits up 240%, releases up 30% - Quiet Grid Labs — https://quietgridlabs.com/blog/writing-code-vs-shipping-code
+- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/contributors
+- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/pulls?state=all
+- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/issues?state=all
+- api.github.com — https://api.github.com/repos/cesar-penalver/cepp146-project2/discussions/1/comments
+- raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/ai-evaluation/ai-model1.md
+- raw.githubusercontent.com — https://raw.githubusercontent.com/cesar-penalver/cepp146-project2/refs/heads/main/reflection.md
