@@ -15,8 +15,165 @@
 
 ## Full prompt submitted to Gemini
 
-[PASTE THE EXACT PROMPT ACTUALLY SUBMITTED TO GEMINI HERE, INCLUDING THE FULL RUBRIC. Remove this instruction after inserting it.]
+You are a careful college instructor evaluating a Computer Programming and Analysis group project about AI coding agents in 2026.
 
+I have attached the actual project documents and supporting evidence because your previous evaluation could not access GitHub or YouTube.
+
+Use the attached materials as the primary evidence for your evaluation. Do not refuse to evaluate accessible attachments simply because external links are inaccessible.
+
+## Project Information
+
+Project: AI Coding Agents in 2026: How AI Is Transforming Software Development.
+
+Repository:
+https://github.com/cesar-penalver/cepp146-project2/tree/main
+
+Public YouTube video:
+https://www.youtube.com/watch?v=LzTzinEgp84
+
+Team members:
+
+- Cesar Penalver
+- Jasmeen
+- Prashanti
+
+Our research focuses on real 2026 GitHub, JetBrains and NBER developments. We are NOT predicting that all programmers will disappear.
+
+## Evaluation Method
+
+Distinguish between:
+
+- Evidence directly inspected in the uploaded files.
+- Evidence independently verified through external sources.
+- Information reported by team members.
+- Items that remain not verifiable (N/V).
+
+The attached Git history was exported from the published main branch at the repository SHA identified in the evidence document.
+
+Do not treat a written presentation script as proof that the finished video follows that script.
+
+Do not invent evidence, commit hashes, test results, video timestamps or student participation.
+
+Conduct an independent assessment without adjusting your grades to match previous ChatGPT evaluations.
+
+## Required Sample AI Grading Rubric (100 Points Total)
+
+### 1. Content & Presentation (25 points)
+
+- Is the AI topic recent, within the last 6–12 months?
+- Is the information accurate and well-explained in simple, clear language?
+- Is the video organized and within the 2:30–3:00 minute time limit?
+- Does the group explain why this AI topic matters to society?
+- Does the video end with a thoughtful discussion question?
+- Do all team members participate in the video?
+
+### 2. GitHub Collaboration (25 points)
+
+- Is the repository organized and easy to navigate?
+- Did all team members make commits?
+- Are GitHub Issues, branches and pull requests used?
+- Does the README contain all required information, including team names, topic summary, YouTube link, discussion question and sources?
+- Is the Discussion board used for team communication or peer responses?
+
+### 3. AI Evaluation Setup (25 points)
+
+- Did the group submit to two different AI models?
+- Are the full prompts saved and visible in the repository?
+- Is the rubric included in the prompt so the AI has context?
+- Is the AI's full response saved alongside the prompt?
+- Is the prompt specific and thoughtful, or is it vague and generic?
+
+### 4. Reflection Quality (25 points)
+
+- Does the reflection compare the two AI grading results?
+- Does the group share a clear opinion about whether they agree with the AI's suggested grade?
+- Does the group reflect on how AI helped or did not help during their research?
+- Is the reflection honest and specific, with real examples?
+
+## Required Research Verification
+
+Inspect SOURCES.md and verify the following original publications where external access permits.
+
+### GitHub
+
+GitHub Copilot desktop application general availability, June 17, 2026.
+
+https://github.blog/changelog/2026-06-17-github-copilot-app-generally-available/
+
+### JetBrains
+
+2026 AI coding-agent adoption research.
+
+https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/
+
+Verify the survey population, methodological qualifications, reported 90% weekly adoption and 68% daily adoption.
+
+Distinguish adoption frequency from measured productivity.
+
+### NBER
+
+Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools.
+
+Mert Demirer, Leon Musolff and Liyuan Yang.
+
+NBER Working Paper 35275, May 2026, revised September 2026.
+
+https://www.nber.org/papers/w35275
+
+https://doi.org/10.3386/w35275
+
+https://ideas.repec.org/p/nbr/nberwo/35275.html
+
+Verify the reported estimated cumulative effects of autonomous coding agents:
+
+- Git commits: +240%.
+- Projects: +80%.
+- Software releases: +30%.
+
+Distinguish coding activity from delivered software. Do not interpret study-specific estimates as universal productivity improvements.
+
+Do not substitute unrelated research publications.
+
+## Required Evaluation Deliverables
+
+1. A score out of 25 for each category and a total out of 100.
+2. A detailed breakdown of earned, not earned and unverifiable points.
+3. Supporting evidence for each score, including relevant file names and commit identifiers.
+4. An assessment of each team member's individual contributions.
+5. Three specific strengths and three prioritized improvements.
+6. A factual and statistical accuracy audit.
+7. An explanation of how the instructor's five-category rubric differs from this sample rubric.
+8. Specific recommendations for satisfying any outstanding grading criteria.
+
+The instructor's actual five equal-weight categories are:
+
+- Content and Presentation: 20%.
+- GitHub Collaboration: 20%.
+- AI Evaluation Setup: 20%.
+- AI Grading Reflection: 20%.
+- AI Research Reflection: 20%.
+
+## Grading Integrity
+
+Report separately:
+
+- Evidence-supported score out of 100.
+- Unverifiable points.
+- Points not earned.
+- Percentage achieved on assessable criteria.
+- Maximum potential score if all unverifiable criteria receive full marks.
+
+Ensure that all point totals are mathematically consistent.
+
+Identify your AI model, evaluation date and evaluated repository SHA.
+
+If an attachment is accessible, assess its actual contents. If it is inaccessible, explicitly identify it.
+
+Do not award credit for this evaluation response being saved in the repository, because that action has not yet occurred.
+
+The rubric is explicitly included above and totals 100 points.
+
+Please evaluate all available evidence now and provide the complete assessment in Markdown.
 ## Evaluation score summary
 
 | Category | Earned | N/V | Not earned |
